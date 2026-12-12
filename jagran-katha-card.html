@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bhagwat Katha & Jagran — Bhavya Nimantran</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+    body { font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #881337 0%, #4C0519 100%); color: #2D1218; min-height: 100vh; overflow-x: hidden; }
+    .font-royal { font-family: 'Playfair Display', Georgia, serif; }
+    .font-cinzel { font-family: 'Cinzel', Georgia, serif; }
+    .card-shell { background-color: #FFF9F5; box-shadow: 0 25px 60px -15px rgba(0,0,0,0.55); border: 1.5px solid rgba(225, 29, 72, 0.3); }
+    .btn-primary { background: linear-gradient(135deg, #9F1239 0%, #881337 100%); color: #FFFFFF; }
+    .btn-accent { background: linear-gradient(135deg, #F59E0B 0%, #EA580C 100%); color: #FFFFFF; }
+  </style>
+</head>
+<body class="py-0 sm:py-8 px-0 sm:px-4 flex justify-center items-start">
+  <main class="card-shell w-full max-w-md sm:rounded-3xl overflow-hidden relative pb-10">
+    <!-- Top Controls -->
+    <div class="absolute top-3 right-3 z-20 flex items-center gap-2">
+      <button id="musicBtn" type="button" class="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/90 text-xs font-semibold text-slate-900 shadow border border-black/10">
+        <i data-lucide="music" class="w-3.5 h-3.5"></i>
+        <span id="musicLabel">Music Off</span>
+      </button>
+      <button id="confettiBtn" type="button" class="p-2 rounded-full bg-white/90 text-slate-900 shadow border border-black/10">
+        <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+      </button>
+    </div>
+
+    <!-- Hero Header -->
+    <section class="px-6 pt-14 pb-8 text-center" style="background: linear-gradient(135deg, #BE123C 0%, #D97706 100%);">
+      <div class="inline-flex items-center gap-2 px-4 py-1 rounded-full text-[11px] font-cinzel tracking-[0.2em] uppercase shadow-sm mb-3" style="background: #FEF3C7; color: #9F1239;">
+        <span id="badgeDisplay">॥ जय माता दी ॥</span>
+      </div>
+      <p id="subHeadDisplay" class="text-xs font-medium opacity-85 mb-2" style="color: #FEF3C7;">Bhavya Mata Ka Jagran & Vishal Bhandara</p>
+      <h1 id="mainTitleDisplay" class="font-royal text-3xl sm:text-4xl font-bold leading-tight" style="color: #FFFFFF;">Maa Bhagwati Jagran</h1>
+      <div class="mt-4 inline-flex items-center gap-2 px-4 py-1.5 rounded-xl bg-white/90 text-xs sm:text-sm font-semibold text-slate-900 shadow-sm">
+        <i data-lucide="calendar" class="w-4 h-4"></i>
+        <span id="dateDisplay">30 Jan 2027 • 08:00 PM</span>
+      </div>
+    </section>
+
+    <!-- Countdown -->
+    <section class="px-5 -mt-4">
+      <div class="rounded-2xl p-4 text-center shadow-lg" style="background: linear-gradient(135deg, #881337 0%, #9F1239 100%); color: #FFFFFF;">
+        <p class="text-[10px] font-cinzel tracking-[0.22em] uppercase opacity-90 mb-2.5">Countdown To Celebration</p>
+        <div class="grid grid-cols-4 gap-2">
+          <div class="rounded-xl bg-white/15 py-2 px-1"><div id="cdDays" class="text-xl font-bold tabular-nums">00</div><div class="text-[10px] uppercase opacity-85">Days</div></div>
+          <div class="rounded-xl bg-white/15 py-2 px-1"><div id="cdHours" class="text-xl font-bold tabular-nums">00</div><div class="text-[10px] uppercase opacity-85">Hours</div></div>
+          <div class="rounded-xl bg-white/15 py-2 px-1"><div id="cdMins" class="text-xl font-bold tabular-nums">00</div><div class="text-[10px] uppercase opacity-85">Mins</div></div>
+          <div class="rounded-xl bg-white/15 py-2 px-1"><div id="cdSecs" class="text-xl font-bold tabular-nums">00</div><div class="text-[10px] uppercase opacity-85">Secs</div></div>
+        </div>
+        <p id="cdDoneMsg" class="hidden text-xs font-semibold mt-2">Celebration is Live! Welcome!</p>
+      </div>
+    </section>
+
+    <!-- Invite Message & Highlight -->
+    <section class="px-6 mt-6 text-center">
+      <p id="messageDisplay" class="text-sm leading-relaxed opacity-90">Aap sabhi bhakt-janon se nivedan hai ki Mata Rani ke bhavya Jagran aur Prasad Bhandare mein padharkar punya ke bhagi banein.</p>
+      <div id="highlightBox" class="mt-4 rounded-xl p-3 bg-white/80 border text-xs font-semibold" style="border-color: rgba(225, 29, 72, 0.3);">
+        <span id="highlightDisplay">Jyoti Prachand: 08:30 PM • Vishal Bhandara: 07:00 PM Se</span>
+      </div>
+    </section>
+
+    <!-- Schedule -->
+    <section class="px-5 mt-6">
+      <h2 class="font-royal text-xl font-bold text-center mb-3">Program Schedule</h2>
+      <div id="scheduleList" class="space-y-2.5"></div>
+    </section>
+
+    <!-- Venue & Maps -->
+    <section class="px-5 mt-6">
+      <div class="rounded-2xl bg-white p-5 border shadow-sm text-center" style="border-color: rgba(225, 29, 72, 0.3);">
+        <p class="text-[11px] font-cinzel tracking-[0.2em] uppercase opacity-70 font-semibold">Venue</p>
+        <h3 id="venueNameDisplay" class="font-royal text-xl font-bold mt-1">Shri Durga Mandir Chowk</h3>
+        <p id="venueAddrDisplay" class="text-xs opacity-75 mt-1">Main Bazaar, Sirsa, Haryana 125055</p>
+        <div class="mt-4 flex gap-2">
+          <a id="mapsBtn" href="https://maps.google.com/?q=Sirsa,Haryana" target="_blank" rel="noopener noreferrer" class="btn-primary flex-1 inline-flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl text-sm font-semibold">
+            <i data-lucide="navigation" class="w-4 h-4"></i>
+            <span>Open in Google Maps</span>
+          </a>
+          <button id="copyAddrBtn" type="button" class="px-4 py-2.5 rounded-xl text-xs font-semibold bg-slate-100 text-slate-800 border border-slate-300">Copy</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- WhatsApp RSVP -->
+    <section class="px-5 mt-6">
+      <div class="rounded-2xl bg-white p-5 border shadow-sm" style="border-color: rgba(225, 29, 72, 0.3);">
+        <h3 class="font-royal text-lg font-bold text-center mb-3">Confirm Your Presence (RSVP)</h3>
+        <form id="rsvpForm" class="space-y-2.5">
+          <input id="guestName" type="text" required placeholder="Aapka Naam (Your Name)" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+          <div class="grid grid-cols-2 gap-2.5">
+            <select id="guestCount" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-sm">
+              <option value="1">1 Guest</option>
+              <option value="2" selected>2 Guests</option>
+              <option value="3">3 Guests</option>
+              <option value="4+">4+ Family</option>
+            </select>
+            <select id="rsvpStatus" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-sm">
+              <option value="Haan, zaroor aayenge!">Haan, Zaroor</option>
+              <option value="Sorry, nahi aa payenge">Nahi Aa Payenge</option>
+            </select>
+          </div>
+          <button type="submit" class="btn-accent w-full py-2.5 rounded-xl text-sm font-bold inline-flex items-center justify-center gap-2">
+            <i data-lucide="message-circle" class="w-4 h-4"></i>
+            <span>Send RSVP on WhatsApp</span>
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="px-6 mt-7 text-center">
+      <button id="shareBtn" type="button" class="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-white text-xs font-semibold border border-slate-300 shadow-sm">
+        <i data-lucide="share-2" class="w-3.5 h-3.5"></i>
+        <span>Share Invitation Link</span>
+      </button>
+      <p class="text-[11px] font-semibold mt-4 opacity-80">Created by Lovely Singh</p>
+      <p class="text-[11px] opacity-80 mt-0.5">
+        <a href="https://wa.me/919588146645?text=Namaste%20Lovely%20Singh!%20Mujhe%20bhi%20ek%20Interactive%20Web%20Card%20banwana%20hai." target="_blank" rel="noopener noreferrer" class="underline font-bold text-emerald-700">Order on WhatsApp</a>
+        •
+        <a href="mailto:lovely81080singh@gmail.com?subject=Web%20Card%20Order" class="underline font-semibold">Email</a>
+      </p>
+    </footer>
+  </main>
+
+  <button id="openEditBtn" type="button" class="fixed bottom-4 right-4 z-30 flex items-center gap-2 px-4 py-2.5 rounded-full bg-slate-900 text-amber-200 text-xs font-semibold shadow-2xl border border-amber-400/50">
+    <i data-lucide="sliders-horizontal" class="w-4 h-4"></i>
+    <span>Edit Card (Seller Mode)</span>
+  </button>
+
+  <div id="editModal" class="fixed inset-0 z-50 hidden bg-black/75 flex items-end sm:items-center justify-center p-0 sm:p-4">
+    <div class="bg-white text-slate-900 w-full max-w-md rounded-t-3xl sm:rounded-3xl max-h-[90vh] flex flex-col overflow-hidden">
+      <div class="px-5 py-4 bg-slate-900 text-amber-200 flex items-center justify-between">
+        <h3 class="font-royal text-lg font-bold">Customize Card</h3>
+        <button id="closeEditBtn" type="button" class="p-1"><i data-lucide="x" class="w-5 h-5"></i></button>
+      </div>
+      <div class="p-5 overflow-y-auto space-y-3 text-sm">
+        <div><label for="inpBadge" class="block text-xs font-semibold mb-1">Top Badge</label><input id="inpBadge" type="text" class="w-full px-3 py-2 rounded-lg border" /></div>
+        <div><label for="inpTitle" class="block text-xs font-semibold mb-1">Main Title / Name</label><input id="inpTitle" type="text" class="w-full px-3 py-2 rounded-lg border" /></div>
+        <div><label for="inpSub" class="block text-xs font-semibold mb-1">Subtitle / Host Name</label><input id="inpSub" type="text" class="w-full px-3 py-2 rounded-lg border" /></div>
+        <div><label for="inpDateTime" class="block text-xs font-semibold mb-1">Event Date &amp; Time</label><input id="inpDateTime" type="datetime-local" class="w-full px-3 py-2 rounded-lg border" /></div>
+        <div><label for="inpHighlight" class="block text-xs font-semibold mb-1">Special Note / Offer / Dress Code</label><input id="inpHighlight" type="text" class="w-full px-3 py-2 rounded-lg border" /></div>
+        <div><label for="inpVenue" class="block text-xs font-semibold mb-1">Venue Name</label><input id="inpVenue" type="text" class="w-full px-3 py-2 rounded-lg border" /></div>
+        <div><label for="inpAddr" class="block text-xs font-semibold mb-1">Full Address</label><input id="inpAddr" type="text" class="w-full px-3 py-2 rounded-lg border" /></div>
+        <div><label for="inpMaps" class="block text-xs font-semibold mb-1">Google Maps Link</label><input id="inpMaps" type="url" class="w-full px-3 py-2 rounded-lg border" /></div>
+        <div><label for="inpWa" class="block text-xs font-semibold mb-1">Client WhatsApp (with 91)</label><input id="inpWa" type="tel" class="w-full px-3 py-2 rounded-lg border" /></div>
+        <div><label for="inpMsg" class="block text-xs font-semibold mb-1">Invitation Message</label><textarea id="inpMsg" rows="2" class="w-full px-3 py-2 rounded-lg border"></textarea></div>
+        <button id="saveBtn" type="button" class="w-full py-2.5 rounded-xl bg-slate-900 text-white font-semibold">Save &amp; Update</button>
+        <button id="downloadBtn" type="button" class="w-full py-2.5 rounded-xl bg-amber-400 text-slate-950 font-bold">Download Client HTML</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="fixed bottom-16 left-1/2 -translate-x-1/2 z-50 hidden px-4 py-2 rounded-full bg-slate-900 text-amber-200 text-xs font-semibold shadow-xl whitespace-nowrap"></div>
+
+  <script>
+    const DEFAULT_DATA = {"badge": "\u0965 \u091c\u092f \u092e\u093e\u0924\u093e \u0926\u0940 \u0965", "title": "Maa Bhagwati Jagran", "subHead": "Bhavya Mata Ka Jagran & Vishal Bhandara", "dateTime": "2027-01-30T20:00", "highlight": "Jyoti Prachand: 08:30 PM \u2022 Vishal Bhandara: 07:00 PM Se", "venueName": "Shri Durga Mandir Chowk", "venueAddr": "Main Bazaar, Sirsa, Haryana 125055", "mapsUrl": "https://maps.google.com/?q=Sirsa,Haryana", "whatsapp": "919876543210", "message": "Aap sabhi bhakt-janon se nivedan hai ki Mata Rani ke bhavya Jagran aur Prasad Bhandare mein padharkar punya ke bhagi banein.", "schedule": [{"name": "Vishal Bhandara Prasad", "time": "07:00 PM", "note": "Prabhu Iccha Tak"}, {"name": "Jyoti Prachand & Bhajan", "time": "08:30 PM", "note": "Live Bhajan Mandali"}, {"name": "Tara Rani Katha & Aarti", "time": "04:30 AM", "note": "Pratah Mangal Aarti"}]};
+    const STORAGE_KEY = "jagran_katha_v1";
+    let cardData = loadData();
+    let cdTimer = null, toastTimer = null, audioCtx = null, musicInt = null, isPlaying = false;
+
+    function loadData() {
+      try {
+        const s = localStorage.getItem(STORAGE_KEY);
+        if (s) return { ...DEFAULT_DATA, ...JSON.parse(s) };
+      } catch (e) {}
+      return JSON.parse(JSON.stringify(DEFAULT_DATA));
+    }
+
+    function saveLocal() {
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(cardData)); } catch (e) {}
+    }
+
+    function showToast(m) {
+      const t = document.getElementById("toast");
+      t.textContent = m;
+      t.classList.remove("hidden");
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => t.classList.add("hidden"), 2500);
+    }
+
+    function fmtDate(iso) {
+      const d = new Date(iso);
+      if (isNaN(d.getTime())) return iso;
+      return d.toLocaleDateString("en-IN", { weekday: "short", day: "numeric", month: "short", year: "numeric" }) + " • " +
+             d.toLocaleTimeString("en-IN", { hour: "2-digit", minute: "2-digit", hour12: true }).toUpperCase();
+    }
+
+    function render() {
+      document.getElementById("badgeDisplay").textContent = cardData.badge;
+      document.getElementById("mainTitleDisplay").textContent = cardData.title;
+      document.getElementById("subHeadDisplay").textContent = cardData.subHead;
+      document.getElementById("dateDisplay").textContent = fmtDate(cardData.dateTime);
+      document.getElementById("messageDisplay").textContent = cardData.message;
+      document.getElementById("highlightDisplay").textContent = cardData.highlight;
+      document.getElementById("venueNameDisplay").textContent = cardData.venueName;
+      document.getElementById("venueAddrDisplay").textContent = cardData.venueAddr;
+      document.getElementById("mapsBtn").href = cardData.mapsUrl || `https://maps.google.com/?q=${encodeURIComponent(cardData.venueAddr)}`;
+
+      const list = document.getElementById("scheduleList");
+      list.innerHTML = "";
+      cardData.schedule.forEach(item => {
+        const div = document.createElement("div");
+        div.className = "rounded-xl bg-white p-3.5 border border-slate-200 flex items-center justify-between gap-3";
+        div.innerHTML = `<div><p class="font-bold text-sm">${item.name}</p><p class="text-xs opacity-70">${item.note}</p></div><span class="text-xs font-bold px-2.5 py-1 rounded-lg bg-slate-100 shrink-0">${item.time}</span>`;
+        list.appendChild(div);
+      });
+
+      startCountdown();
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function startCountdown() {
+      if (cdTimer) clearInterval(cdTimer);
+      function tick() {
+        const diff = new Date(cardData.dateTime).getTime() - Date.now();
+        const msg = document.getElementById("cdDoneMsg");
+        if (isNaN(diff) || diff <= 0) {
+          ["cdDays","cdHours","cdMins","cdSecs"].forEach(id => document.getElementById(id).textContent = "00");
+          msg.classList.remove("hidden");
+          return;
+        }
+        msg.classList.add("hidden");
+        document.getElementById("cdDays").textContent = String(Math.floor(diff / 86400000)).padStart(2, "0");
+        document.getElementById("cdHours").textContent = String(Math.floor((diff / 3600000) % 24)).padStart(2, "0");
+        document.getElementById("cdMins").textContent = String(Math.floor((diff / 60000) % 60)).padStart(2, "0");
+        document.getElementById("cdSecs").textContent = String(Math.floor((diff / 1000) % 60)).padStart(2, "0");
+      }
+      tick();
+      cdTimer = setInterval(tick, 1000);
+    }
+
+    function playNote(freq) {
+      if (!audioCtx) return;
+      const o = audioCtx.createOscillator(), g = audioCtx.createGain();
+      o.type = "sine"; o.frequency.setValueAtTime(freq, audioCtx.currentTime);
+      g.gain.setValueAtTime(0.001, audioCtx.currentTime);
+      g.gain.exponentialRampToValueAtTime(0.07, audioCtx.currentTime + 0.08);
+      g.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + 1.1);
+      o.connect(g); g.connect(audioCtx.destination); o.start(); o.stop(audioCtx.currentTime + 1.15);
+    }
+
+    document.getElementById("musicBtn").addEventListener("click", () => {
+      const lbl = document.getElementById("musicLabel");
+      if (isPlaying) { clearInterval(musicInt); isPlaying = false; lbl.textContent = "Music Off"; showToast("Music paused"); return; }
+      try {
+        const AC = window.AudioContext || window.webkitAudioContext;
+        if (!audioCtx) audioCtx = new AC();
+        if (audioCtx.state === "suspended") audioCtx.resume();
+        const notes = [261.63, 293.66, 329.63, 392.00, 440.00, 523.25];
+        let i = 0; playNote(notes[0]);
+        musicInt = setInterval(() => { i = (i + 1) % notes.length; playNote(notes[i]); }, 800);
+        isPlaying = true; lbl.textContent = "Music On"; showToast("Playing celebration chimes");
+      } catch (e) { showToast("Audio unavailable"); }
+    });
+
+    document.getElementById("confettiBtn").addEventListener("click", () => {
+      if (typeof confetti === "function") confetti({ particleCount: 50, spread: 65, origin: { y: 0.6 } });
+      showToast("Warm wishes sent!");
+    });
+
+    document.getElementById("copyAddrBtn").addEventListener("click", () => {
+      const txt = `${cardData.venueName}, ${cardData.venueAddr}`;
+      if (navigator.clipboard) navigator.clipboard.writeText(txt).then(() => showToast("Address copied!"));
+      else showToast("Please copy manually");
+    });
+
+    document.getElementById("shareBtn").addEventListener("click", () => {
+      const url = window.location.href;
+      const msg = `${cardData.title} — ${fmtDate(cardData.dateTime)} at ${cardData.venueName}.`;
+      if (navigator.share) navigator.share({ title: cardData.title, text: msg, url }).catch(() => {});
+      else if (navigator.clipboard) navigator.clipboard.writeText(`${msg} ${url}`).then(() => showToast("Link copied!"));
+    });
+
+    document.getElementById("rsvpForm").addEventListener("submit", e => {
+      e.preventDefault();
+      const n = document.getElementById("guestName").value.trim();
+      const c = document.getElementById("guestCount").value;
+      const s = document.getElementById("rsvpStatus").value;
+      const txt = `Namaste! Main *${n}* (${c} Guests) — ${cardData.title} ke liye RSVP: *${s}*`;
+      window.open(`https://wa.me/${cardData.whatsapp}?text=${encodeURIComponent(txt)}`, "_blank", "noopener,noreferrer");
+    });
+
+    document.getElementById("openEditBtn").addEventListener("click", () => {
+      document.getElementById("inpBadge").value = cardData.badge;
+      document.getElementById("inpTitle").value = cardData.title;
+      document.getElementById("inpSub").value = cardData.subHead;
+      document.getElementById("inpDateTime").value = cardData.dateTime;
+      document.getElementById("inpHighlight").value = cardData.highlight;
+      document.getElementById("inpVenue").value = cardData.venueName;
+      document.getElementById("inpAddr").value = cardData.venueAddr;
+      document.getElementById("inpMaps").value = cardData.mapsUrl;
+      document.getElementById("inpWa").value = cardData.whatsapp;
+      document.getElementById("inpMsg").value = cardData.message;
+      document.getElementById("editModal").classList.remove("hidden");
+    });
+    document.getElementById("closeEditBtn").addEventListener("click", () => document.getElementById("editModal").classList.add("hidden"));
+
+    function applyEdit() {
+      cardData.badge = document.getElementById("inpBadge").value.trim() || DEFAULT_DATA.badge;
+      cardData.title = document.getElementById("inpTitle").value.trim() || DEFAULT_DATA.title;
+      cardData.subHead = document.getElementById("inpSub").value.trim() || DEFAULT_DATA.subHead;
+      cardData.dateTime = document.getElementById("inpDateTime").value || DEFAULT_DATA.dateTime;
+      cardData.highlight = document.getElementById("inpHighlight").value.trim() || DEFAULT_DATA.highlight;
+      cardData.venueName = document.getElementById("inpVenue").value.trim() || DEFAULT_DATA.venueName;
+      cardData.venueAddr = document.getElementById("inpAddr").value.trim() || DEFAULT_DATA.venueAddr;
+      cardData.mapsUrl = document.getElementById("inpMaps").value.trim() || `https://maps.google.com/?q=${encodeURIComponent(cardData.venueAddr)}`;
+      cardData.whatsapp = document.getElementById("inpWa").value.replace(/\D/g, "") || DEFAULT_DATA.whatsapp;
+      cardData.message = document.getElementById("inpMsg").value.trim() || DEFAULT_DATA.message;
+      saveLocal(); render();
+    }
+
+    document.getElementById("saveBtn").addEventListener("click", () => {
+      applyEdit();
+      document.getElementById("editModal").classList.add("hidden");
+      showToast("Card updated!");
+    });
+
+    document.getElementById("downloadBtn").addEventListener("click", () => {
+      applyEdit();
+      const clone = document.documentElement.cloneNode(true);
+      const b = clone.querySelector("#openEditBtn"), m = clone.querySelector("#editModal");
+      if (b) b.remove(); if (m) m.remove();
+      const html = "<!DOCTYPE html>\n" + clone.outerHTML.replace(/const DEFAULT_DATA = \{[\s\S]*?\};/, `const DEFAULT_DATA = ${JSON.stringify(cardData, null, 2)};`);
+      const blob = new Blob([html], { type: "text/html" });
+      const u = URL.createObjectURL(blob), a = document.createElement("a");
+      a.href = u; a.download = `${cardData.title.replace(/\s+/g, "-")}.html`;
+      document.body.appendChild(a); a.click(); a.remove(); URL.revokeObjectURL(u);
+      showToast("Client HTML downloaded!");
+    });
+
+    render();
+  </script>
+</body>
+</html>

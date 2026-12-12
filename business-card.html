@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Business Visiting Card — Interactive Web Card</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap');
+    body { font-family: 'Inter', sans-serif; background: radial-gradient(circle at top, #1E293B 0%, #090D16 100%); color: #F8FAFC; min-height: 100vh; overflow-x: hidden; }
+    .font-royal { font-family: 'Playfair Display', Georgia, serif; }
+    .card-shell { background: #111827; border: 1.5px solid rgba(212, 175, 55, 0.35); box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.7); }
+    .btn-gold { background: linear-gradient(135deg, #F59E0B 0%, #D97706 100%); color: #0F172A; font-weight: 700; }
+  </style>
+</head>
+<body class="py-0 sm:py-8 px-0 sm:px-4 flex justify-center items-start">
+  <main class="card-shell w-full max-w-md sm:rounded-3xl overflow-hidden pb-10">
+    <!-- Top Banner -->
+    <section class="bg-gradient-to-br from-slate-800 via-slate-900 to-amber-950/60 px-6 pt-10 pb-8 text-center border-b border-amber-500/20">
+      <div id="avatarCircle" class="w-20 h-20 rounded-2xl bg-gradient-to-br from-amber-400 to-amber-600 text-slate-950 font-extrabold text-2xl flex items-center justify-center mx-auto shadow-lg">
+        FM
+      </div>
+      <span id="categoryBadge" class="inline-block mt-4 px-3 py-1 rounded-full bg-amber-400/15 text-amber-300 text-[11px] font-bold uppercase tracking-wider border border-amber-400/30">
+        Verified Business
+      </span>
+      <h1 id="bizNameDisplay" class="font-royal text-3xl font-bold text-white mt-2">Friends Motors</h1>
+      <p id="ownerDisplay" class="text-xs text-slate-300 mt-1">Owner: Harpreet Singh • Pre-Owned Cars &amp; Finance</p>
+      <p id="timingDisplay" class="text-[11px] text-amber-300/90 mt-2">Open Daily: 09:30 AM – 07:30 PM</p>
+    </section>
+
+    <!-- 1-Tap Quick Actions -->
+    <section class="px-5 -mt-5">
+      <div class="grid grid-cols-4 gap-2 bg-slate-800/95 p-3 rounded-2xl border border-slate-700 shadow-xl text-center">
+        <a id="callBtn" href="tel:+919876543210" class="flex flex-col items-center gap-1 py-2 rounded-xl hover:bg-slate-700/60 transition">
+          <div class="w-9 h-9 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center"><i data-lucide="phone" class="w-4 h-4"></i></div>
+          <span class="text-[11px] font-semibold">Call</span>
+        </a>
+        <a id="waBtn" href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer" class="flex flex-col items-center gap-1 py-2 rounded-xl hover:bg-slate-700/60 transition">
+          <div class="w-9 h-9 rounded-full bg-green-500/20 text-green-400 flex items-center justify-center"><i data-lucide="message-circle" class="w-4 h-4"></i></div>
+          <span class="text-[11px] font-semibold">WhatsApp</span>
+        </a>
+        <a id="mapsBtn" href="https://maps.google.com/?q=Sirsa,Haryana" target="_blank" rel="noopener noreferrer" class="flex flex-col items-center gap-1 py-2 rounded-xl hover:bg-slate-700/60 transition">
+          <div class="w-9 h-9 rounded-full bg-sky-500/20 text-sky-400 flex items-center justify-center"><i data-lucide="map-pin" class="w-4 h-4"></i></div>
+          <span class="text-[11px] font-semibold">Location</span>
+        </a>
+        <button id="saveContactBtn" type="button" class="flex flex-col items-center gap-1 py-2 rounded-xl hover:bg-slate-700/60 transition">
+          <div class="w-9 h-9 rounded-full bg-amber-500/20 text-amber-400 flex items-center justify-center"><i data-lucide="user-plus" class="w-4 h-4"></i></div>
+          <span class="text-[11px] font-semibold">Save</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- About & Services -->
+    <section class="px-5 mt-6 space-y-4">
+      <div class="rounded-2xl bg-slate-800/70 p-4 border border-slate-700/80">
+        <h2 class="text-xs font-bold uppercase tracking-wider text-amber-300 mb-1.5">About Business</h2>
+        <p id="aboutDisplay" class="text-xs text-slate-300 leading-relaxed">
+          Best quality second-hand cars, instant RC transfer, aur easy finance facility ke saath trusted dealership.
+        </p>
+      </div>
+
+      <div class="rounded-2xl bg-slate-800/70 p-4 border border-slate-700/80">
+        <h2 class="text-xs font-bold uppercase tracking-wider text-amber-300 mb-2.5">Services &amp; Highlights</h2>
+        <div id="servicesList" class="space-y-2 text-xs"></div>
+      </div>
+
+      <!-- Address Box -->
+      <div class="rounded-2xl bg-slate-800/70 p-4 border border-slate-700/80 text-center">
+        <p class="text-xs font-bold uppercase tracking-wider text-amber-300">Visit Us</p>
+        <p id="addrDisplay" class="text-xs text-slate-300 mt-1.5">V.P.O. Ramnagaria, Distt. Sirsa, Haryana</p>
+        <div class="mt-3 flex gap-2">
+          <a id="mapsBtn2" href="https://maps.google.com/?q=Sirsa,Haryana" target="_blank" rel="noopener noreferrer" class="btn-gold flex-1 py-2.5 rounded-xl text-xs inline-flex items-center justify-center gap-1.5">
+            <i data-lucide="navigation" class="w-3.5 h-3.5"></i>
+            <span>Open Google Maps</span>
+          </a>
+          <button id="copyAddrBtn" type="button" class="px-4 py-2.5 rounded-xl text-xs font-semibold bg-slate-700 text-white">Copy</button>
+        </div>
+      </div>
+
+      <!-- Quick Inquiry -->
+      <form id="inqForm" class="rounded-2xl bg-slate-800/70 p-4 border border-slate-700/80 space-y-2.5">
+        <h3 class="text-sm font-bold text-white text-center">Send Quick Inquiry</h3>
+        <input id="inqName" type="text" required placeholder="Your Name" class="w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-xs text-white" />
+        <input id="inqNeed" type="text" required placeholder="What are you looking for?" class="w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-xs text-white" />
+        <button type="submit" class="btn-gold w-full py-2.5 rounded-xl text-xs">Message on WhatsApp</button>
+      </form>
+    </section>
+
+    <!-- Footer -->
+    <footer class="px-6 mt-7 text-center">
+      <button id="shareBtn" type="button" class="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-slate-800 text-xs font-semibold text-amber-200 border border-amber-400/30">
+        <i data-lucide="share-2" class="w-3.5 h-3.5"></i>
+        <span>Share Business Card</span>
+      </button>
+      <p class="text-[11px] font-semibold text-amber-300/90 mt-4">Created by Lovely Singh</p>
+      <p class="text-[11px] text-slate-400 mt-0.5">
+        <a href="https://wa.me/919588146645?text=Namaste%20Lovely%20Singh!%20Mujhe%20bhi%20ek%20Interactive%20Web%20Card%20banwana%20hai." target="_blank" rel="noopener noreferrer" class="underline font-bold text-emerald-400">Order on WhatsApp</a>
+        •
+        <a href="mailto:lovely81080singh@gmail.com?subject=Digital%20Visiting%20Card%20Order" class="underline text-slate-200">Email</a>
+      </p>
+    </footer>
+  </main>
+
+  <button id="openEditBtn" type="button" class="fixed bottom-4 right-4 z-30 flex items-center gap-2 px-4 py-2.5 rounded-full bg-amber-400 text-slate-950 text-xs font-bold shadow-2xl">
+    <i data-lucide="sliders-horizontal" class="w-4 h-4"></i>
+    <span>Edit Card (Seller Mode)</span>
+  </button>
+
+  <div id="editModal" class="fixed inset-0 z-50 hidden bg-black/80 flex items-end sm:items-center justify-center p-0 sm:p-4">
+    <div class="bg-slate-900 text-white w-full max-w-md rounded-t-3xl sm:rounded-3xl max-h-[90vh] flex flex-col overflow-hidden border border-amber-400/30">
+      <div class="px-5 py-4 bg-slate-800 flex items-center justify-between">
+        <h3 class="font-royal text-lg font-bold text-amber-300">Customize Business Card</h3>
+        <button id="closeEditBtn" type="button" class="p-1"><i data-lucide="x" class="w-5 h-5"></i></button>
+      </div>
+      <div class="p-5 overflow-y-auto space-y-3 text-sm">
+        <div><label for="inpBiz" class="block text-xs font-semibold mb-1">Business Name</label><input id="inpBiz" type="text" class="w-full px-3 py-2 rounded-lg bg-slate-800 border border-slate-700" /></div>
+        <div><label for="inpOwner" class="block text-xs font-semibold mb-1">Owner &amp; Tagline</label><input id="inpOwner" type="text" class="w-full px-3 py-2 rounded-lg bg-slate-800 border border-slate-700" /></div>
+        <div><label for="inpBadge" class="block text-xs font-semibold mb-1">Category Badge</label><input id="inpBadge" type="text" class="w-full px-3 py-2 rounded-lg bg-slate-800 border border-slate-700" /></div>
+        <div><label for="inpTiming" class="block text-xs font-semibold mb-1">Opening Hours</label><input id="inpTiming" type="text" class="w-full px-3 py-2 rounded-lg bg-slate-800 border border-slate-700" /></div>
+        <div><label for="inpPhone" class="block text-xs font-semibold mb-1">Phone / WhatsApp (with 91)</label><input id="inpPhone" type="tel" class="w-full px-3 py-2 rounded-lg bg-slate-800 border border-slate-700" /></div>
+        <div><label for="inpAddr" class="block text-xs font-semibold mb-1">Shop Address</label><input id="inpAddr" type="text" class="w-full px-3 py-2 rounded-lg bg-slate-800 border border-slate-700" /></div>
+        <div><label for="inpMaps" class="block text-xs font-semibold mb-1">Google Maps Link</label><input id="inpMaps" type="url" class="w-full px-3 py-2 rounded-lg bg-slate-800 border border-slate-700" /></div>
+        <div><label for="inpAbout" class="block text-xs font-semibold mb-1">About Business</label><textarea id="inpAbout" rows="2" class="w-full px-3 py-2 rounded-lg bg-slate-800 border border-slate-700"></textarea></div>
+        <button id="saveBtn" type="button" class="w-full py-2.5 rounded-xl bg-amber-400 text-slate-950 font-bold">Save &amp; Update</button>
+        <button id="downloadBtn" type="button" class="w-full py-2.5 rounded-xl bg-slate-700 text-white font-semibold">Download Client HTML</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="fixed bottom-16 left-1/2 -translate-x-1/2 z-50 hidden px-4 py-2 rounded-full bg-amber-400 text-slate-950 text-xs font-bold shadow-xl whitespace-nowrap"></div>
+
+  <script>
+    const DEFAULT_DATA = {
+      bizName: "Friends Motors",
+      owner: "Pre-Owned Cars & Easy Finance",
+      badge: "Verified Business",
+      timing: "Open Daily: 09:30 AM – 07:30 PM",
+      phone: "919876543210",
+      addr: "V.P.O. Ramnagaria, Distt. Sirsa, Haryana",
+      mapsUrl: "https://maps.google.com/?q=Sirsa,Haryana",
+      about: "Best quality second-hand cars, instant RC transfer, aur easy finance facility ke saath trusted dealership.",
+      services: [
+        { name: "Certified Used Cars", price: "Best Deals" },
+        { name: "Instant Loan & Finance", price: "Low EMI" },
+        { name: "RC Transfer & Insurance", price: "Hassle-Free" }
+      ]
+    };
+    const STORAGE_KEY = "digital_biz_card_v1";
+    let cardData = loadData(), toastTimer = null;
+
+    function loadData() {
+      try { const s = localStorage.getItem(STORAGE_KEY); if (s) return { ...DEFAULT_DATA, ...JSON.parse(s) }; } catch (e) {}
+      return JSON.parse(JSON.stringify(DEFAULT_DATA));
+    }
+    function saveLocal() { try { localStorage.setItem(STORAGE_KEY, JSON.stringify(cardData)); } catch (e) {} }
+    function showToast(m) {
+      const t = document.getElementById("toast"); t.textContent = m; t.classList.remove("hidden");
+      if (toastTimer) clearTimeout(toastTimer); toastTimer = setTimeout(() => t.classList.add("hidden"), 2500);
+    }
+
+    function render() {
+      const initials = cardData.bizName.split(/\s+/).map(w => w[0]).join("").slice(0, 2).toUpperCase() || "LS";
+      document.getElementById("avatarCircle").textContent = initials;
+      document.getElementById("categoryBadge").textContent = cardData.badge;
+      document.getElementById("bizNameDisplay").textContent = cardData.bizName;
+      document.getElementById("ownerDisplay").textContent = cardData.owner;
+      document.getElementById("timingDisplay").textContent = cardData.timing;
+      document.getElementById("aboutDisplay").textContent = cardData.about;
+      document.getElementById("addrDisplay").textContent = cardData.addr;
+      document.getElementById("callBtn").href = `tel:+${cardData.phone}`;
+      document.getElementById("waBtn").href = `https://wa.me/${cardData.phone}`;
+      const mUrl = cardData.mapsUrl || `https://maps.google.com/?q=${encodeURIComponent(cardData.addr)}`;
+      document.getElementById("mapsBtn").href = mUrl;
+      document.getElementById("mapsBtn2").href = mUrl;
+
+      const list = document.getElementById("servicesList");
+      list.innerHTML = "";
+      cardData.services.forEach(s => {
+        const d = document.createElement("div");
+        d.className = "flex items-center justify-between py-1.5 border-b border-slate-700/60 last:border-0";
+        d.innerHTML = `<span class="text-slate-200 font-medium">${s.name}</span><span class="text-amber-300 font-semibold">${s.price}</span>`;
+        list.appendChild(d);
+      });
+      if (window.lucide) lucide.createIcons();
+    }
+
+    document.getElementById("saveContactBtn").addEventListener("click", () => {
+      const vcf = `BEGIN:VCARD\nVERSION:3.0\nFN:${cardData.bizName}\nTEL;TYPE=CELL:+${cardData.phone}\nADR:;;${cardData.addr};;;;\nEND:VCARD`;
+      const blob = new Blob([vcf], { type: "text/vcard" });
+      const u = URL.createObjectURL(blob), a = document.createElement("a");
+      a.href = u; a.download = `${cardData.bizName.replace(/\s+/g, "-")}.vcf`;
+      document.body.appendChild(a); a.click(); a.remove(); URL.revokeObjectURL(u);
+      showToast("Contact card (.vcf) downloaded!");
+    });
+
+    document.getElementById("copyAddrBtn").addEventListener("click", () => {
+      if (navigator.clipboard) navigator.clipboard.writeText(cardData.addr).then(() => showToast("Address copied!"));
+    });
+
+    document.getElementById("shareBtn").addEventListener("click", () => {
+      const url = window.location.href;
+      if (navigator.share) navigator.share({ title: cardData.bizName, text: `${cardData.bizName} — ${cardData.owner}`, url }).catch(() => {});
+      else if (navigator.clipboard) navigator.clipboard.writeText(url).then(() => showToast("Card link copied!"));
+    });
+
+    document.getElementById("inqForm").addEventListener("submit", e => {
+      e.preventDefault();
+      const n = document.getElementById("inqName").value.trim();
+      const q = document.getElementById("inqNeed").value.trim();
+      const txt = `Namaste ${cardData.bizName}! Main *${n}* hoon. Inquiry: ${q}`;
+      window.open(`https://wa.me/${cardData.phone}?text=${encodeURIComponent(txt)}`, "_blank", "noopener,noreferrer");
+    });
+
+    document.getElementById("openEditBtn").addEventListener("click", () => {
+      document.getElementById("inpBiz").value = cardData.bizName;
+      document.getElementById("inpOwner").value = cardData.owner;
+      document.getElementById("inpBadge").value = cardData.badge;
+      document.getElementById("inpTiming").value = cardData.timing;
+      document.getElementById("inpPhone").value = cardData.phone;
+      document.getElementById("inpAddr").value = cardData.addr;
+      document.getElementById("inpMaps").value = cardData.mapsUrl;
+      document.getElementById("inpAbout").value = cardData.about;
+      document.getElementById("editModal").classList.remove("hidden");
+    });
+    document.getElementById("closeEditBtn").addEventListener("click", () => document.getElementById("editModal").classList.add("hidden"));
+
+    function applyEdit() {
+      cardData.bizName = document.getElementById("inpBiz").value.trim() || DEFAULT_DATA.bizName;
+      cardData.owner = document.getElementById("inpOwner").value.trim() || DEFAULT_DATA.owner;
+      cardData.badge = document.getElementById("inpBadge").value.trim() || DEFAULT_DATA.badge;
+      cardData.timing = document.getElementById("inpTiming").value.trim() || DEFAULT_DATA.timing;
+      cardData.phone = document.getElementById("inpPhone").value.replace(/\D/g, "") || DEFAULT_DATA.phone;
+      cardData.addr = document.getElementById("inpAddr").value.trim() || DEFAULT_DATA.addr;
+      cardData.mapsUrl = document.getElementById("inpMaps").value.trim() || `https://maps.google.com/?q=${encodeURIComponent(cardData.addr)}`;
+      cardData.about = document.getElementById("inpAbout").value.trim() || DEFAULT_DATA.about;
+      saveLocal(); render();
+    }
+
+    document.getElementById("saveBtn").addEventListener("click", () => { applyEdit(); document.getElementById("editModal").classList.add("hidden"); showToast("Business card updated!"); });
+    document.getElementById("downloadBtn").addEventListener("click", () => {
+      applyEdit();
+      const clone = document.documentElement.cloneNode(true);
+      const b = clone.querySelector("#openEditBtn"), m = clone.querySelector("#editModal");
+      if (b) b.remove(); if (m) m.remove();
+      const html = "<!DOCTYPE html>\n" + clone.outerHTML.replace(/const DEFAULT_DATA = \{[\s\S]*?\};/, `const DEFAULT_DATA = ${JSON.stringify(cardData, null, 2)};`);
+      const blob = new Blob([html], { type: "text/html" });
+      const u = URL.createObjectURL(blob), a = document.createElement("a");
+      a.href = u; a.download = `${cardData.bizName.replace(/\s+/g, "-")}-Card.html`;
+      document.body.appendChild(a); a.click(); a.remove(); URL.revokeObjectURL(u);
+      showToast("Client HTML downloaded!");
+    });
+
+    render();
+  </script>
+</body>
+</html>
