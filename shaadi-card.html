@@ -904,11 +904,12 @@
     });
 
     document.getElementById("shareCardBtn").addEventListener("click", () => {
-      const shareText = `You are cordially invited to the wedding of ${cardData.groom} & ${cardData.bride} on ${formatDisplayDate(cardData.dateTime)} at ${cardData.venueName}. Location: ${cardData.mapsUrl}`;
+      const cardUrl = window.location.href;
+      const shareMsg = `You are cordially invited to the wedding of ${cardData.groom} & ${cardData.bride} on ${formatDisplayDate(cardData.dateTime)} at ${cardData.venueName}.`;
       if (navigator.share) {
-        navigator.share({ title: `${cardData.groom} & ${cardData.bride} Wedding`, text: shareText }).catch(() => {});
+        navigator.share({ title: `${cardData.groom} & ${cardData.bride} — Shubh Vivah`, text: shareMsg, url: cardUrl }).catch(() => {});
       } else {
-        copyText(shareText, "Invitation text copied to share on WhatsApp!");
+        copyText(`${shareMsg} Open Card: ${cardUrl}`, "Invitation link copied to share on WhatsApp!");
       }
     });
 
