@@ -141,6 +141,60 @@
     </div>
   </section>
 
+  <!-- Live Card Demo Video Section -->
+  <section id="liveDemoSection" class="border-b border-purple-500/20 bg-gradient-to-b from-[#130924] to-[#0D0816] py-10 px-4">
+    <div class="max-w-4xl mx-auto text-center">
+      <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-[#D4AF37]/15 border border-[#D4AF37]/40 text-[#F6E299] text-xs font-bold tracking-wider uppercase">
+        <i data-lucide="play-circle" class="w-3.5 h-3.5 text-[#D4AF37]"></i>
+        Live Demo • Dekho Kaise Chalta Hai
+      </span>
+
+      <h2 class="font-display text-2xl sm:text-3xl font-bold text-white mt-3">
+        Interactive Digital Card <span class="gold-text">Live Demo</span>
+      </h2>
+      <p class="text-sm text-purple-200/80 max-w-xl mx-auto mt-2">
+        Dekhein sirf ₹499 mein aapka Shaadi, Birthday, Griha Pravesh ya Business Card phone par kaise kaam karta hai.
+      </p>
+
+      <div class="mt-6 max-w-[300px] sm:max-w-[320px] mx-auto rounded-3xl overflow-hidden border-2 border-[#D4AF37]/70 shadow-[0_14px_40px_rgba(124,58,237,0.35)] bg-black">
+        <video id="studioDemoVideo" autoplay muted loop playsinline controls preload="auto" class="w-full block aspect-[9/16] object-cover">
+          <source src="demo-card.mp4" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
+      </div>
+
+      <div class="mt-5 flex flex-wrap items-center justify-center gap-3">
+        <button type="button" onclick="toggleDemoSound()" id="demoSoundBtn" class="btn-primary px-5 py-2.5 rounded-xl text-sm font-bold inline-flex items-center gap-2 cursor-pointer">
+          <i data-lucide="volume-2" class="w-4 h-4"></i>
+          <span>Awaaz On Karein (Unmute)</span>
+        </button>
+        <a href="https://wa.me/919588146645?text=Namaste%20Lovely%20Singh!%20Maine%20aapka%20Live%20Demo%20video%20dekha%2C%20mujhe%20bhi%20Digital%20Card%20banwana%20hai." target="_blank" rel="noopener noreferrer" class="btn-secondary px-5 py-2.5 rounded-xl text-sm font-semibold inline-flex items-center gap-2">
+          <i data-lucide="message-circle" class="w-4 h-4 text-emerald-400"></i>
+          <span>Order Now (₹499)</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    function toggleDemoSound() {
+      var vid = document.getElementById('studioDemoVideo');
+      var btn = document.getElementById('demoSoundBtn');
+      if (!vid || !btn) return;
+      if (vid.muted) {
+        vid.muted = false;
+        vid.play();
+        btn.innerHTML = '<i data-lucide="volume-x" class="w-4 h-4"></i><span>Mute Karein</span>';
+      } else {
+        vid.muted = true;
+        btn.innerHTML = '<i data-lucide="volume-2" class="w-4 h-4"></i><span>Awaaz On Karein (Unmute)</span>';
+      }
+      if (window.lucide && typeof window.lucide.createIcons === 'function') {
+        window.lucide.createIcons();
+      }
+    }
+  </script>
+
   <!-- Main Portfolio Showcase -->
   <main id="portfolioSection" class="max-w-5xl mx-auto px-4 py-10">
     <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
@@ -428,7 +482,7 @@
         title: "AI Product & Brand Commercial Ads",
         desc: "High-impact AI product ads, cinematic VFX & 9:16 social Reels edited for brands and creators.",
         image: AD_VFX_IMG,
-        link: "https://lovelysinghportfoliowebsite-123.vercel.app/",
+        link: "https://lovely-singh-creations-ai-video-edi.vercel.app",
         tag: "Portfolio"
       },
       {
@@ -455,12 +509,12 @@
         title: "Neon Astro Striker — HTML5 Game",
         desc: "Original mobile-friendly HTML5 space shooter game built and published on itch.io with custom synth audio.",
         image: GAME_SAMPLE_IMG,
-        link: "https://lovelysinghportfoliowebsite-123.vercel.app/",
+        link: "https://lovely-singh-creations-ai-video-edi.vercel.app",
         tag: "Interactive"
       }
     ];
 
-    const STORAGE_KEY = "lovely_singh_hub_projects_v4";
+    const STORAGE_KEY = "lovely_singh_hub_projects_v5";
     const CATEGORIES = ["All Work", "Web Invites & Cards", "Thumbnails & Design", "Video & AI Edits", "Client Projects"];
 
     let projects = loadProjects();
