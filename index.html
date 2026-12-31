@@ -1,45 +1,57 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hi-IN">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Lovely Singh Creations — Portfolio, Web Shaadi Cards &amp; Design Hub</title>
-  <meta name="description" content="Lovely Singh Creations — 20 Live Interactive Web Shaadi Cards, Festive Greeting Cards, AI Video Edits, YouTube Thumbnails &amp; Digital Business Cards." />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Lovely Singh Creations — Shaadi Digital Invite Card (₹499 se) | Sirsa</title>
+  <meta name="description" content="Shaadi ka digital invite card, 24–48 ghante me, ₹499 se. Interactive wedding websites, 3D luxury invite cards, demo videos, live map, music &amp; WhatsApp RSVP — 5.0★ Google rated studio in Sirsa." />
   <link rel="icon" type="image/png" href="./favicon.png" />
-  <meta property="og:title" content="Lovely Singh Creations — 20 Live Projects" />
-  <meta property="og:description" content="Interactive Web Shaadi Cards, Festive 2027 Greeting Cards, AI Video Editing &amp; Thumbnails." />
-  <meta property="og:image" content="./logo.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://lovely-singh-studio.vercel.app/" />
+  <meta property="og:title" content="Lovely Singh Creations — Shaadi Digital Invite Card ₹499 se" />
+  <meta property="og:description" content="24–48 ghante me ready • ₹499, ₹999 &amp; ₹1,499 Combo (Card + Video) • 5.0★ Google Rating (16 Verified Reviews) • Direct WhatsApp Order." />
+  <meta property="og:image" content="https://lovely-singh-studio.vercel.app/logo.png" />
+  <meta name="theme-color" content="#100C1D" />
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
-  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script defer src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg-void: #100C1D;
+      --bg-void: #0E0A1A;
       --bg-royal: #170E23;
       --bg-elevated: #21122F;
-      --bg-card: rgba(29, 17, 45, 0.84);
-      --gold-bright: #F2DC9B;
+      --bg-card: rgba(29, 17, 45, 0.88);
+      --gold-bright: #F5E1A4;
       --gold-main: #D6B46F;
       --gold-deep: #A98440;
       --text-main: #FAF5E8;
       --text-muted: #D5C8E8;
       --border-gold: rgba(214, 180, 111, 0.28);
-      --border-purple: rgba(154, 108, 214, 0.24);
+      --wa-green: #22C55E;
     }
 
-    html { scroll-behavior: smooth; }
+    html {
+      scroll-behavior: smooth;
+      overflow-x: clip;
+    }
 
     body {
-      font-family: 'Inter', system-ui, sans-serif;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
       background-color: var(--bg-void);
       background-image:
-        radial-gradient(ellipse 80% 45% at 50% -8%, rgba(86, 40, 130, 0.34), transparent 70%),
-        radial-gradient(ellipse 60% 40% at 90% 40%, rgba(56, 24, 92, 0.22), transparent 70%),
-        radial-gradient(ellipse 60% 40% at 10% 80%, rgba(62, 26, 98, 0.20), transparent 70%);
+        radial-gradient(ellipse 85% 45% at 50% -10%, rgba(102, 46, 158, 0.34), transparent 70%),
+        radial-gradient(ellipse 55% 40% at 95% 35%, rgba(66, 26, 108, 0.24), transparent 70%),
+        radial-gradient(ellipse 55% 40% at 5% 80%, rgba(56, 24, 92, 0.22), transparent 70%);
       color: var(--text-main);
-      overflow-x: hidden;
+      overflow-x: clip;
+      -webkit-tap-highlight-color: transparent;
+      padding-bottom: 76px;
+    }
+
+    @media (min-width: 640px) {
+      body { padding-bottom: 0; }
     }
 
     .font-display {
@@ -48,30 +60,45 @@
 
     .glass-card {
       background: var(--bg-card);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
       border: 1px solid var(--border-gold);
-      box-shadow: 0 12px 32px -12px rgba(7, 3, 14, 0.72);
+      box-shadow: 0 12px 30px -12px rgba(5, 2, 12, 0.72);
+      transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
     }
 
     .glass-card:hover {
-      border-color: rgba(242, 220, 155, 0.56);
+      border-color: rgba(245, 225, 164, 0.52);
     }
 
     .gold-text {
-      background: linear-gradient(135deg, #FAF0C6 0%, #D6B46F 52%, #A98440 100%);
+      background: linear-gradient(135deg, #FFF3CE 0%, #D6B46F 52%, #B58D45 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
     }
 
     .gold-ring {
       box-shadow:
-        0 0 0 1.5px rgba(214, 180, 111, 0.55),
-        0 10px 30px -6px rgba(102, 48, 158, 0.55);
+        0 0 0 1.5px rgba(214, 180, 111, 0.58),
+        0 12px 32px -8px rgba(110, 52, 168, 0.58);
+    }
+
+    .btn-wa {
+      background: linear-gradient(135deg, #25D366 0%, #16A34A 100%);
+      color: #04150B;
+      font-weight: 800;
+      box-shadow: 0 10px 26px -6px rgba(34, 197, 94, 0.42);
+      transition: transform 0.16s ease, filter 0.16s ease, box-shadow 0.16s ease;
+    }
+
+    .btn-wa:hover {
+      transform: translateY(-1px);
+      filter: brightness(1.06);
+      box-shadow: 0 14px 30px -6px rgba(34, 197, 94, 0.55);
     }
 
     .btn-primary {
-      background: linear-gradient(135deg, #F2DC9B 0%, #D6B46F 50%, #A98440 100%);
+      background: linear-gradient(135deg, #F5E1A4 0%, #D6B46F 52%, #A98440 100%);
       color: #140B22;
       font-weight: 700;
       transition: transform 0.16s ease, box-shadow 0.16s ease, filter 0.16s ease;
@@ -79,33 +106,30 @@
 
     .btn-primary:hover {
       transform: translateY(-1px);
-      box-shadow: 0 10px 26px -6px rgba(214, 180, 111, 0.45);
+      box-shadow: 0 10px 24px -6px rgba(214, 180, 111, 0.42);
       filter: brightness(1.04);
     }
 
     .btn-secondary {
-      background: rgba(54, 28, 86, 0.55);
-      border: 1px solid rgba(214, 180, 111, 0.34);
+      background: rgba(54, 28, 86, 0.58);
+      border: 1px solid rgba(214, 180, 111, 0.36);
       color: #FAF5E8;
       transition: background 0.16s ease, border-color 0.16s ease;
     }
 
     .btn-secondary:hover {
-      background: rgba(78, 42, 122, 0.72);
-      border-color: rgba(242, 220, 155, 0.65);
+      background: rgba(78, 42, 122, 0.76);
+      border-color: rgba(245, 225, 164, 0.65);
+    }
+
+    .pack-popular {
+      background: linear-gradient(180deg, rgba(48, 24, 76, 0.96) 0%, rgba(26, 14, 42, 0.96) 100%);
+      border: 1.5px solid rgba(245, 225, 164, 0.78);
+      box-shadow: 0 18px 44px -14px rgba(214, 180, 111, 0.32);
     }
 
     .no-scrollbar::-webkit-scrollbar { display: none; }
     .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
-
-    .toast-anim {
-      animation: fadeUp 0.22s ease-out forwards;
-    }
-
-    @keyframes fadeUp {
-      from { opacity: 0; transform: translate(-50%, 14px); }
-      to { opacity: 1; transform: translate(-50%, 0); }
-    }
 
     .line-clamp-2 {
       display: -webkit-box;
@@ -115,272 +139,218 @@
     }
 
     section[id], main[id] {
-      scroll-margin-top: 112px;
+      scroll-margin-top: 108px;
+    }
+
+    details summary::-webkit-details-marker { display: none; }
+    details[open] .faq-chevron { transform: rotate(180deg); }
+    .faq-chevron { transition: transform 0.2s ease; }
+
+    .toast-anim {
+      animation: fadeUp 0.22s ease-out forwards;
+    }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translate(-50%, 14px); }
+      to { opacity: 1; transform: translate(-50%, 0); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
     }
   </style>
 </head>
 <body class="min-h-screen antialiased">
 
-  <!-- Sticky Top Navbar -->
-  <header id="siteHeader" class="sticky top-0 z-40 bg-[#100C1D]/92 backdrop-blur-md border-b border-[#D6B46F]/25">
+  <!-- Sticky Top Header -->
+  <header id="siteHeader" class="sticky top-0 z-40 bg-[#0E0A1A]/94 backdrop-blur-md border-b border-[#D6B46F]/25">
     <div class="max-w-6xl mx-auto px-4 py-2.5 flex items-center justify-between gap-3">
       <a href="#top" class="flex items-center gap-2.5 min-w-0">
-        <img src="./logo-icon.png" alt="Lovely Singh Creations LS Logo" class="w-10 h-10 rounded-xl object-cover shrink-0 border border-[#D6B46F]/55 shadow-lg" />
+        <img src="./logo-icon.png" alt="Lovely Singh Creations LS Logo" class="w-10 h-10 rounded-xl object-cover shrink-0 border border-[#D6B46F]/55 shadow" />
         <div class="truncate">
           <p class="text-sm font-bold text-[#FAF5E8] leading-tight truncate tracking-wide">Lovely Singh Creations</p>
-          <p class="text-[11px] text-[#D6B46F]/90 truncate">Digital Studio • Sirsa, Haryana</p>
+          <p class="text-[11px] text-[#D6B46F] truncate">5.0★ Google Rated • Sirsa, Haryana</p>
         </div>
       </a>
 
-      <div class="flex items-center gap-2 shrink-0">
-        <a href="https://wa.me/919588146645?text=Namaste%20Lovely%20Singh!%20Mujhe%20Interactive%20Web%20Card%20ya%20Video%20Editing%20order%20karna%20hai." target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex btn-secondary px-3 py-2 rounded-xl text-xs font-semibold items-center gap-1.5">
-          <i data-lucide="message-circle" class="w-3.5 h-3.5 text-emerald-400"></i>
-          <span>WhatsApp</span>
-        </a>
-        <a href="#orderSection" class="btn-primary px-3.5 py-2 rounded-xl text-xs inline-flex items-center gap-1.5">
-          <i data-lucide="send" class="w-3.5 h-3.5"></i>
-          <span>Book Project</span>
-        </a>
-      </div>
+      <a href="#packagesSection" class="shrink-0 btn-secondary min-h-[40px] px-3.5 py-2 rounded-xl text-xs font-semibold inline-flex items-center gap-1.5">
+        <i data-lucide="tag" class="w-3.5 h-3.5 text-[#F5E1A4]"></i>
+        <span>Packages</span>
+      </a>
     </div>
   </header>
 
-  <!-- Hero Section -->
+  <!-- Hero Section: Main Shaadi Card Offer + ONE Big Top Button -->
   <section id="top" class="relative overflow-hidden border-b border-[#D6B46F]/20">
-    <img src="./hero-bg.jpg" alt="Lovely Singh Creations Studio Backdrop" class="absolute inset-0 w-full h-full object-cover opacity-20 mix-blend-lighten" />
-    <div class="absolute inset-0 bg-gradient-to-b from-[#170E23]/80 via-[#100C1D]/88 to-[#100C1D]"></div>
+    <img src="./hero-bg.jpg" alt="" aria-hidden="true" class="absolute inset-0 w-full h-full object-cover opacity-20 mix-blend-lighten pointer-events-none" />
+    <div class="absolute inset-0 bg-gradient-to-b from-[#170E23]/82 via-[#0E0A1A]/90 to-[#0E0A1A] pointer-events-none"></div>
 
-    <div class="relative z-10 max-w-5xl mx-auto px-4 pt-9 pb-11 sm:pt-12 sm:pb-14 text-center">
-      <!-- Official Brand Logo Crest -->
-      <div class="mx-auto w-28 h-28 sm:w-32 sm:h-32 rounded-3xl overflow-hidden gold-ring bg-[#170E23] mb-5">
+    <div class="relative z-10 max-w-4xl mx-auto px-4 pt-9 pb-11 sm:pt-12 sm:pb-14 text-center">
+      <!-- Brand Crest -->
+      <div class="mx-auto w-24 h-24 sm:w-28 sm:h-28 rounded-3xl overflow-hidden gold-ring bg-[#170E23] mb-5">
         <img src="./logo.png" alt="Lovely Singh Creations Official Logo" class="w-full h-full object-cover" />
       </div>
 
-      <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#21122F]/90 border border-[#D6B46F]/45 text-[11px] sm:text-xs font-semibold text-[#F2DC9B] mb-4">
-        <i data-lucide="sparkles" class="w-3.5 h-3.5 text-[#D6B46F]"></i>
-        <span>Official Creative Portfolio • 20 Live Projects</span>
-      </div>
+      <!-- Verified Google Rating Badge -->
+      <a href="https://www.google.com/maps/place//data=!4m2!3m1!1s0x6e0d066b34b60257:0xbfca26c3953fbfb1" target="_blank" rel="noopener noreferrer"
+         class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#21122F]/92 border border-[#D6B46F]/45 text-xs font-semibold text-[#F5E1A4] mb-4 hover:border-[#F5E1A4] transition">
+        <span class="text-amber-400 tracking-tight">★★★★★</span>
+        <span>5.0/5 Google Rating • 16 Reviews</span>
+      </a>
 
-      <h1 class="font-display text-3xl sm:text-5xl font-bold text-white leading-tight max-w-3xl mx-auto">
-        Video Editing, <span class="gold-text">Web Shaadi Cards</span> &amp; Thumbnails
+      <!-- Exact Requested Main Headline -->
+      <h1 class="font-display text-3xl sm:text-5xl font-bold text-white leading-[1.18] max-w-3xl mx-auto">
+        Shaadi ka digital invite card, <span class="gold-text">24–48 ghante me, ₹499 se</span>
       </h1>
 
       <p class="text-sm sm:text-base text-[#D5C8E8] max-w-2xl mx-auto mt-3.5 leading-relaxed">
-        Premium interactive wedding invitations, festive 2027 digital cards, AI commercial ads, VFX Reels &amp; high-CTR YouTube thumbnails — crafted to impress on first tap.
+        Phone par 1-click me khulne wala interactive wedding card — Royal animation, music, live Google Map, countdown aur WhatsApp RSVP ke saath.
       </p>
 
-      <!-- Clear Key Stats Row -->
-      <div class="mt-6 flex flex-wrap items-center justify-center gap-2.5 text-xs font-semibold">
-        <span class="px-3.5 py-1.5 rounded-full bg-[#21122F]/90 border border-[#D6B46F]/30 text-[#FAF5E8]">2+ Years Experience</span>
-        <span class="px-3.5 py-1.5 rounded-full bg-[#21122F]/90 border border-[#D6B46F]/30 text-[#FAF5E8]">100+ Videos &amp; Designs</span>
-        <span class="px-3.5 py-1.5 rounded-full bg-[#D6B46F]/18 border border-[#D6B46F]/55 text-[#F2DC9B]" id="totalCountBadge">20 Live Projects</span>
+      <!-- ONE Big Primary CTA Button at Top -->
+      <div class="mt-7 flex justify-center">
+        <a href="https://wa.me/919588146645?text=Namaste%20Lovely%20Singh!%20Mujhe%20Shaadi%20ka%20digital%20invite%20card%20banwana%20hai.%20Please%20details%20bhejein."
+           target="_blank" rel="noopener noreferrer"
+           class="btn-wa w-full sm:w-auto min-h-[56px] px-8 py-4 rounded-2xl text-base sm:text-lg inline-flex items-center justify-center gap-2.5">
+          <i data-lucide="message-circle" class="w-5 h-5"></i>
+          <span>WhatsApp Order ke liye</span>
+        </a>
       </div>
 
-      <!-- Direct Action Buttons -->
-      <div class="mt-7 flex flex-wrap items-center justify-center gap-3">
-        <a href="#portfolioSection" class="btn-primary px-5 py-2.5 rounded-xl text-sm inline-flex items-center gap-2">
-          <i data-lucide="layout-grid" class="w-4 h-4"></i>
-          <span>Explore All 20 Projects</span>
-        </a>
-        <a href="https://wa.me/919588146645?text=Namaste%20Lovely%20Singh!%20Mujhe%20bhi%20ek%20Interactive%20Web%20Card%20banwana%20hai." target="_blank" rel="noopener noreferrer" class="btn-secondary px-5 py-2.5 rounded-xl text-sm font-semibold inline-flex items-center gap-2">
-          <i data-lucide="message-circle" class="w-4 h-4 text-emerald-400"></i>
-          <span>Order on WhatsApp</span>
-        </a>
-        <a href="mailto:lovely81080singh@gmail.com?subject=New%20Project%20Inquiry" class="btn-secondary px-4 py-2.5 rounded-xl text-sm font-semibold inline-flex items-center gap-2">
-          <i data-lucide="mail" class="w-4 h-4 text-[#F2DC9B]"></i>
-          <span class="hidden sm:inline">lovely81080singh@gmail.com</span>
-          <span class="sm:hidden">Email Me</span>
-        </a>
-        <a href="https://instagram.com/lovelysingh81080" target="_blank" rel="noopener noreferrer" class="btn-secondary px-4 py-2.5 rounded-xl text-sm font-semibold inline-flex items-center gap-2">
-          <i data-lucide="instagram" class="w-4 h-4 text-pink-300"></i>
-          <span>@lovelysingh81080</span>
-        </a>
+      <!-- Subtle Trust Strip -->
+      <div class="mt-5 flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-[11px] sm:text-xs text-[#D5C8E8]">
+        <span class="inline-flex items-center gap-1"><i data-lucide="clock" class="w-3.5 h-3.5 text-[#D6B46F]"></i> 24–48 Hr Delivery</span>
+        <span class="inline-flex items-center gap-1"><i data-lucide="smartphone" class="w-3.5 h-3.5 text-[#D6B46F]"></i> 100% Mobile-First</span>
+        <span class="inline-flex items-center gap-1"><i data-lucide="shield-check" class="w-3.5 h-3.5 text-[#D6B46F]"></i> Preview Dekh Kar Final Payment</span>
       </div>
     </div>
   </section>
 
-  <!-- Clean Single-Row Sticky Highlights Jump Bar -->
+  <!-- Single-Row Quick Jump Bar -->
   <nav id="quickHighlightsBar" class="sticky top-[61px] z-30 border-b border-[#D6B46F]/25 bg-[#170E23]/95 backdrop-blur-md">
-    <div class="max-w-6xl mx-auto px-3 py-2.5 flex items-center justify-start sm:justify-center gap-2 overflow-x-auto no-scrollbar text-xs font-semibold">
-      <a href="#festiveSpotlightSection" class="shrink-0 px-3 py-1.5 rounded-full bg-[#D6B46F]/20 border border-[#D6B46F]/55 text-[#F2DC9B] hover:bg-[#D6B46F] hover:text-[#140B22] transition">✨ Festive 2027</a>
-      <a href="#portfolioSection" onclick="window.selectCategory('Web Invites & Cards')" class="shrink-0 px-3 py-1.5 rounded-full bg-[#21122F] border border-[#9A6CD6]/35 text-[#EFE9FA] hover:border-[#D6B46F] hover:text-[#F2DC9B] transition">💍 Wedding &amp; Event Cards</a>
-      <a href="#liveDemoSection" class="shrink-0 px-3 py-1.5 rounded-full bg-[#21122F] border border-[#9A6CD6]/35 text-[#EFE9FA] hover:border-[#D6B46F] hover:text-[#F2DC9B] transition">🎬 Live Video Demo</a>
-      <a href="#portfolioSection" onclick="window.selectCategory('Video & AI Edits')" class="shrink-0 px-3 py-1.5 rounded-full bg-[#21122F] border border-[#9A6CD6]/35 text-[#EFE9FA] hover:border-[#D6B46F] hover:text-[#F2DC9B] transition">🔥 Reels &amp; AI Ads</a>
-      <a href="#portfolioSection" onclick="window.selectCategory('Thumbnails & Design')" class="shrink-0 px-3 py-1.5 rounded-full bg-[#21122F] border border-[#9A6CD6]/35 text-[#EFE9FA] hover:border-[#D6B46F] hover:text-[#F2DC9B] transition">🎨 Thumbnails</a>
-      <a href="https://playgama.com/game/o2npr7ihfg7ias" target="_blank" rel="noopener noreferrer" class="shrink-0 px-3 py-1.5 rounded-full bg-emerald-950/80 border border-emerald-400/45 text-emerald-200 hover:bg-emerald-500 hover:text-[#07150F] transition">🎮 Play Game</a>
-      <a href="#orderSection" class="shrink-0 px-3 py-1.5 rounded-full bg-[#21122F] border border-[#9A6CD6]/35 text-[#EFE9FA] hover:border-[#D6B46F] hover:text-[#F2DC9B] transition">📩 Book Now</a>
+    <div class="max-w-6xl mx-auto px-3 py-2 flex items-center justify-start sm:justify-center gap-2 overflow-x-auto no-scrollbar text-xs font-semibold">
+      <a href="#portfolioSection" onclick="window.selectCategory('Wedding & Event Cards')" class="shrink-0 min-h-[36px] inline-flex items-center px-3.5 py-1.5 rounded-full bg-[#D6B46F]/20 border border-[#D6B46F]/55 text-[#F5E1A4] hover:bg-[#D6B46F] hover:text-[#140B22] transition">💍 Wedding Cards</a>
+      <a href="#packagesSection" class="shrink-0 min-h-[36px] inline-flex items-center px-3.5 py-1.5 rounded-full bg-[#21122F] border border-[#9A6CD6]/35 text-[#EFE9FA] hover:border-[#D6B46F] transition">💰 Pricing (₹499–₹1,499)</a>
+      <a href="#liveDemoSection" class="shrink-0 min-h-[36px] inline-flex items-center px-3.5 py-1.5 rounded-full bg-[#21122F] border border-[#9A6CD6]/35 text-[#EFE9FA] hover:border-[#D6B46F] transition">🎬 Video Demos</a>
+      <a href="#reviewsSection" class="shrink-0 min-h-[36px] inline-flex items-center px-3.5 py-1.5 rounded-full bg-[#21122F] border border-[#9A6CD6]/35 text-[#EFE9FA] hover:border-[#D6B46F] transition">⭐ Google Reviews</a>
+      <a href="#stepsSection" class="shrink-0 min-h-[36px] inline-flex items-center px-3.5 py-1.5 rounded-full bg-[#21122F] border border-[#9A6CD6]/35 text-[#EFE9FA] hover:border-[#D6B46F] transition">📋 Order Steps</a>
+      <a href="#faqSection" class="shrink-0 min-h-[36px] inline-flex items-center px-3.5 py-1.5 rounded-full bg-[#21122F] border border-[#9A6CD6]/35 text-[#EFE9FA] hover:border-[#D6B46F] transition">❓ FAQ</a>
     </div>
   </nav>
 
-  <!-- Clear Highlights & Festive Spotlight -->
-  <section id="festiveSpotlightSection" class="border-b border-[#D6B46F]/20 bg-gradient-to-b from-[#170E23] via-[#130C20] to-[#100C1D] py-10 px-4">
+  <!-- 3 Clear Packages Section -->
+  <section id="packagesSection" class="border-b border-[#D6B46F]/20 py-12 px-4">
     <div class="max-w-6xl mx-auto">
-
-      <!-- Clean 4-Card Highlights At-a-Glance -->
-      <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-9">
-        <a href="#portfolioSection" class="glass-card rounded-2xl p-4 flex items-center gap-3 hover:-translate-y-0.5 transition">
-          <div class="w-10 h-10 rounded-xl bg-[#D6B46F]/18 border border-[#D6B46F]/40 flex items-center justify-center shrink-0">
-            <i data-lucide="layers" class="w-5 h-5 text-[#F2DC9B]"></i>
-          </div>
-          <div>
-            <div class="font-display text-xl font-bold text-[#F2DC9B] leading-tight">20 Live</div>
-            <div class="text-[11px] text-[#D5C8E8]">Verified Projects</div>
-          </div>
-        </a>
-        <a href="#festiveSpotlightCards" class="glass-card rounded-2xl p-4 flex items-center gap-3 hover:-translate-y-0.5 transition">
-          <div class="w-10 h-10 rounded-xl bg-[#D6B46F]/18 border border-[#D6B46F]/40 flex items-center justify-center shrink-0">
-            <i data-lucide="sparkles" class="w-5 h-5 text-[#F2DC9B]"></i>
-          </div>
-          <div>
-            <div class="font-display text-xl font-bold text-[#F2DC9B] leading-tight">2 New</div>
-            <div class="text-[11px] text-[#D5C8E8]">Christmas &amp; NY 2027</div>
-          </div>
-        </a>
-        <a href="#portfolioSection" onclick="window.selectCategory('Web Invites & Cards')" class="glass-card rounded-2xl p-4 flex items-center gap-3 hover:-translate-y-0.5 transition">
-          <div class="w-10 h-10 rounded-xl bg-[#D6B46F]/18 border border-[#D6B46F]/40 flex items-center justify-center shrink-0">
-            <i data-lucide="heart" class="w-5 h-5 text-[#F2DC9B]"></i>
-          </div>
-          <div>
-            <div class="font-display text-xl font-bold text-[#F2DC9B] leading-tight">₹499–₹999</div>
-            <div class="text-[11px] text-[#D5C8E8]">Custom Web Cards</div>
-          </div>
-        </a>
-        <a href="https://playgama.com/game/o2npr7ihfg7ias" target="_blank" rel="noopener noreferrer" class="glass-card rounded-2xl p-4 flex items-center gap-3 border-emerald-400/35 hover:border-emerald-300/70 hover:-translate-y-0.5 transition">
-          <div class="w-10 h-10 rounded-xl bg-emerald-500/18 border border-emerald-400/40 flex items-center justify-center shrink-0">
-            <i data-lucide="gamepad-2" class="w-5 h-5 text-emerald-300"></i>
-          </div>
-          <div>
-            <div class="font-display text-xl font-bold text-emerald-300 leading-tight">Play Live</div>
-            <div class="text-[11px] text-emerald-100/80">Neon Astro Striker</div>
-          </div>
-        </a>
+      <div class="text-center mb-8">
+        <p class="text-xs font-bold uppercase tracking-widest text-[#D6B46F]">Simple &amp; Transparent Pricing</p>
+        <h2 class="font-display text-2xl sm:text-4xl font-bold text-white mt-1.5">Apna Shaadi Card <span class="gold-text">Package Chunein</span></h2>
+        <p class="text-sm text-[#D5C8E8] mt-2 max-w-xl mx-auto">Koi hidden charge nahi — preview dekh kar pasand aaye tabhi final payment karein.</p>
       </div>
 
-      <!-- Festive Spotlight Heading -->
-      <div class="text-center mb-6">
-        <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-[#D6B46F]/15 border border-[#D6B46F]/45 text-[#F2DC9B] text-[11px] font-bold tracking-wider uppercase">
-          <i data-lucide="sparkles" class="w-3.5 h-3.5 text-[#D6B46F]"></i>
-          New Launch • Festive Interactive Cards
-        </span>
-        <h2 class="font-display text-2xl sm:text-3xl font-bold text-white mt-2.5">
-          Christmas &amp; Happy New Year <span class="gold-text">2027</span> Live Cards
-        </h2>
-        <p class="text-sm text-[#D5C8E8] mt-1.5 max-w-2xl mx-auto">
-          Song switcher, scratch-to-reveal blessing, 15s voice wish recorder, photo memory frame, auto WhatsApp share link &amp; 1080×1920 Status PNG download.
-        </p>
-      </div>
-
-      <!-- Festive Spotlight Cards -->
-      <div id="festiveSpotlightCards" class="grid grid-cols-1 md:grid-cols-2 gap-5">
-        <a href="./christmas-card.html" class="group block rounded-2xl overflow-hidden glass-card hover:-translate-y-1 transition-all duration-300">
-          <div class="relative aspect-[16/9] overflow-hidden bg-[#170E23]">
-            <img src="./christmas-card.jpg" alt="Merry Christmas Interactive Card" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
-            <div class="absolute inset-0 bg-gradient-to-t from-[#100C1D]/75 via-transparent to-transparent"></div>
-            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full text-[11px] font-bold bg-gradient-to-r from-[#F2DC9B] to-[#D6B46F] text-[#140B22] shadow">NEW • Live Demo</span>
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-5 items-stretch">
+        <!-- ₹499 Starter Pack -->
+        <div class="glass-card rounded-3xl p-6 flex flex-col">
+          <div class="flex items-center justify-between gap-2">
+            <span class="px-3 py-1 rounded-full text-[11px] font-bold bg-[#2B1742] text-[#F5E1A4] border border-[#D6B46F]/35">Starter Pack</span>
+            <span class="text-[11px] text-[#D5C8E8]">24–48 Hrs</span>
           </div>
-          <div class="p-5 flex items-center justify-between gap-4">
-            <div class="min-w-0">
-              <h3 class="font-display text-lg sm:text-xl font-bold text-[#F2DC9B] truncate">🎄 Merry Christmas Card</h3>
-              <p class="text-xs text-[#D5C8E8] mt-1">Snowfall • Song Changer • Scratch Surprise • Voice Wish • Status PNG</p>
-            </div>
-            <span class="shrink-0 btn-primary px-4 py-2 rounded-xl text-xs">Open →</span>
+          <div class="mt-4">
+            <div class="font-display text-4xl font-bold text-white">₹499</div>
+            <p class="text-xs text-[#D5C8E8] mt-1">Basic Interactive Digital Card</p>
           </div>
-        </a>
-
-        <a href="./new-year-2027-card.html" class="group block rounded-2xl overflow-hidden glass-card hover:-translate-y-1 transition-all duration-300">
-          <div class="relative aspect-[16/9] overflow-hidden bg-[#170E23]">
-            <img src="./new-year-2027-card.jpg" alt="Happy New Year 2027 Interactive Card" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
-            <div class="absolute inset-0 bg-gradient-to-t from-[#100C1D]/75 via-transparent to-transparent"></div>
-            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full text-[11px] font-bold bg-gradient-to-r from-[#F2DC9B] to-[#D6B46F] text-[#140B22] shadow">TRENDING 2027</span>
-          </div>
-          <div class="p-5 flex items-center justify-between gap-4">
-            <div class="min-w-0">
-              <h3 class="font-display text-lg sm:text-xl font-bold text-[#F2DC9B] truncate">🎆 Happy New Year 2027 Card</h3>
-              <p class="text-xs text-[#D5C8E8] mt-1">2027 Medallion Gate • Fireworks • Goals Capsule • Song &amp; Voice Wish</p>
-            </div>
-            <span class="shrink-0 btn-primary px-4 py-2 rounded-xl text-xs">Open →</span>
-          </div>
-        </a>
-      </div>
-
-      <!-- Studio Feature Highlights Strip -->
-      <div class="mt-8 grid grid-cols-2 md:grid-cols-4 gap-3 text-center">
-        <div class="rounded-xl bg-[#21122F]/70 border border-[#9A6CD6]/25 px-3 py-3">
-          <p class="text-xs font-bold text-[#F2DC9B]">📱 100% Mobile-First</p>
-          <p class="text-[11px] text-[#D5C8E8] mt-0.5">Smooth on every phone</p>
+          <ul class="mt-5 space-y-2.5 text-sm text-[#EFE9FA] flex-1">
+            <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-[#D6B46F] shrink-0 mt-0.5"></i><span>Mobile-first Shaadi / Birthday / Griha Pravesh card</span></li>
+            <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-[#D6B46F] shrink-0 mt-0.5"></i><span>Couple names, family names &amp; event schedule</span></li>
+            <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-[#D6B46F] shrink-0 mt-0.5"></i><span>Live Countdown timer &amp; background music</span></li>
+            <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-[#D6B46F] shrink-0 mt-0.5"></i><span>1-tap Google Maps venue button</span></li>
+            <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-[#D6B46F] shrink-0 mt-0.5"></i><span>WhatsApp shareable link + 2 free text edits</span></li>
+          </ul>
+          <a href="https://wa.me/919588146645?text=Namaste%20Lovely%20Singh!%20Mujhe%20%E2%82%B9499%20Starter%20Digital%20Card%20order%20karna%20hai." target="_blank" rel="noopener noreferrer"
+             class="mt-6 btn-secondary min-h-[48px] w-full rounded-xl text-sm font-bold inline-flex items-center justify-center gap-2">
+            <i data-lucide="message-circle" class="w-4 h-4 text-emerald-400"></i>
+            <span>₹499 Pack Order Karein</span>
+          </a>
         </div>
-        <div class="rounded-xl bg-[#21122F]/70 border border-[#9A6CD6]/25 px-3 py-3">
-          <p class="text-xs font-bold text-[#F2DC9B]">🎵 Music, Maps &amp; RSVP</p>
-          <p class="text-[11px] text-[#D5C8E8] mt-0.5">Built-in interactive features</p>
+
+        <!-- ₹999 Most Popular Royal Pack -->
+        <div class="pack-popular rounded-3xl p-6 flex flex-col relative">
+          <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 px-4 py-1 rounded-full text-[11px] font-extrabold bg-gradient-to-r from-[#FFF3CE] to-[#D6B46F] text-[#140B22] shadow-lg whitespace-nowrap">
+            ★ MOST POPULAR
+          </div>
+          <div class="flex items-center justify-between gap-2 mt-1">
+            <span class="px-3 py-1 rounded-full text-[11px] font-bold bg-[#D6B46F]/20 text-[#F5E1A4] border border-[#D6B46F]/55">Royal Wedding</span>
+            <span class="text-[11px] text-[#F5E1A4]">24–48 Hrs</span>
+          </div>
+          <div class="mt-4">
+            <div class="font-display text-4xl font-bold gold-text">₹999</div>
+            <p class="text-xs text-[#D5C8E8] mt-1">Royal Theme Animated Wedding Website</p>
+          </div>
+          <ul class="mt-5 space-y-2.5 text-sm text-white flex-1">
+            <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-[#F5E1A4] shrink-0 mt-0.5"></i><span><strong>₹499 Pack ke saare features</strong> + Royal animated intro</span></li>
+            <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-[#F5E1A4] shrink-0 mt-0.5"></i><span>Curtain / Ribbon / Potli / Rajasthani / Anand Karaj themes</span></li>
+            <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-[#F5E1A4] shrink-0 mt-0.5"></i><span>All functions: Haldi, Mehndi, Sangeet, Baraat &amp; Phere</span></li>
+            <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-[#F5E1A4] shrink-0 mt-0.5"></i><span>Photo Gallery, Scratch Reveal &amp; Live WhatsApp RSVP</span></li>
+            <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-[#F5E1A4] shrink-0 mt-0.5"></i><span>Custom favorite song option + 3 free text edits</span></li>
+          </ul>
+          <a href="https://wa.me/919588146645?text=Namaste%20Lovely%20Singh!%20Mujhe%20%E2%82%B9999%20Royal%20Wedding%20Card%20order%20karna%20hai." target="_blank" rel="noopener noreferrer"
+             class="mt-6 btn-wa min-h-[48px] w-full rounded-xl text-sm inline-flex items-center justify-center gap-2">
+            <i data-lucide="message-circle" class="w-4 h-4"></i>
+            <span>₹999 Royal Pack Order Karein</span>
+          </a>
         </div>
-        <div class="rounded-xl bg-[#21122F]/70 border border-[#9A6CD6]/25 px-3 py-3">
-          <p class="text-xs font-bold text-[#F2DC9B]">⚡ Instant WhatsApp Link</p>
-          <p class="text-[11px] text-[#D5C8E8] mt-0.5">1-tap family &amp; client share</p>
-        </div>
-        <div class="rounded-xl bg-[#21122F]/70 border border-[#9A6CD6]/25 px-3 py-3">
-          <p class="text-xs font-bold text-[#F2DC9B]">🚀 Fast Delivery</p>
-          <p class="text-[11px] text-[#D5C8E8] mt-0.5">Ready in 24–48 hours</p>
+
+        <!-- ₹1,499 Combo Pack (Website Card + Invitation Video) -->
+        <div class="glass-card rounded-3xl p-6 flex flex-col">
+          <div class="flex items-center justify-between gap-2">
+            <span class="px-3 py-1 rounded-full text-[11px] font-bold bg-purple-900/70 text-[#F5E1A4] border border-purple-400/45">Best Value Combo</span>
+            <span class="text-[11px] text-emerald-300 font-semibold">Priority 24 Hr</span>
+          </div>
+          <div class="mt-4">
+            <div class="font-display text-4xl font-bold text-white">₹1,499 <span class="text-sm font-sans font-semibold text-emerald-300">Only</span></div>
+            <p class="text-xs text-[#D5C8E8] mt-1">Website Card + 60s Invitation Video Combo</p>
+          </div>
+          <ul class="mt-5 space-y-2.5 text-sm text-[#EFE9FA] flex-1">
+            <li class="flex items-start gap-2.5"><i data-lucide="sparkles" class="w-4 h-4 text-[#D6B46F] shrink-0 mt-0.5"></i><span><strong>Complete Royal / 3D Website Card</strong> (₹999 pack included)</span></li>
+            <li class="flex items-start gap-2.5"><i data-lucide="sparkles" class="w-4 h-4 text-[#D6B46F] shrink-0 mt-0.5"></i><span><strong>60-sec HD Invitation Video</strong> (WhatsApp Status &amp; Reel ready)</span></li>
+            <li class="flex items-start gap-2.5"><i data-lucide="sparkles" class="w-4 h-4 text-[#D6B46F] shrink-0 mt-0.5"></i><span>Custom QR Code card (print ya share karne ke liye)</span></li>
+            <li class="flex items-start gap-2.5"><i data-lucide="sparkles" class="w-4 h-4 text-[#D6B46F] shrink-0 mt-0.5"></i><span>Multiple venue Google Map pins, Music &amp; RSVP</span></li>
+            <li class="flex items-start gap-2.5"><i data-lucide="sparkles" class="w-4 h-4 text-[#D6B46F] shrink-0 mt-0.5"></i><span>Priority delivery + 5 free edits + 12 month live link</span></li>
+          </ul>
+          <a href="https://wa.me/919588146645?text=Namaste%20Lovely%20Singh!%20Mujhe%20%E2%82%B91%2C499%20Combo%20Pack%20(Website%20Card%20%2B%20Invitation%20Video)%20order%20karna%20hai." target="_blank" rel="noopener noreferrer"
+             class="mt-6 btn-primary min-h-[48px] w-full rounded-xl text-sm inline-flex items-center justify-center gap-2">
+            <i data-lucide="message-circle" class="w-4 h-4"></i>
+            <span>₹1,499 Combo Order Karein</span>
+          </a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Live Card Demo Video Section -->
-  <section id="liveDemoSection" class="border-b border-[#D6B46F]/20 bg-gradient-to-b from-[#170E23] to-[#100C1D] py-10 px-4">
-    <div class="max-w-4xl mx-auto text-center">
-      <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-[#D6B46F]/15 border border-[#D6B46F]/45 text-[#F2DC9B] text-[11px] font-bold tracking-wider uppercase">
-        <i data-lucide="play-circle" class="w-3.5 h-3.5 text-[#D6B46F]"></i>
-        Live Demo • Dekho Kaise Chalta Hai
-      </span>
-
-      <h2 class="font-display text-2xl sm:text-3xl font-bold text-white mt-3">
-        Interactive Digital Card <span class="gold-text">Live Demo</span>
-      </h2>
-      <p class="text-sm text-[#D5C8E8] max-w-xl mx-auto mt-2">
-        Dekhein sirf ₹499 mein aapka Shaadi, Birthday, Griha Pravesh ya Business Card phone par kaise kaam karta hai.
-      </p>
-
-      <div class="mt-6 max-w-[300px] sm:max-w-[320px] mx-auto rounded-3xl overflow-hidden border-2 border-[#D6B46F]/70 shadow-[0_18px_46px_rgba(92,42,150,0.45)] bg-black">
-        <video id="studioDemoVideo" autoplay muted loop playsinline controls preload="metadata" class="w-full block aspect-[9/16] object-cover">
-          <source src="./demo-card.mp4" type="video/mp4" />
-          Your browser does not support the video tag.
-        </video>
-      </div>
-
-      <div class="mt-5 flex flex-wrap items-center justify-center gap-3">
-        <button type="button" onclick="toggleDemoSound()" id="demoSoundBtn" class="btn-primary px-5 py-2.5 rounded-xl text-sm inline-flex items-center gap-2 cursor-pointer">
-          <i data-lucide="volume-2" class="w-4 h-4"></i>
-          <span>Awaaz On Karein (Unmute)</span>
-        </button>
-        <a href="https://wa.me/919588146645?text=Namaste%20Lovely%20Singh!%20Maine%20aapka%20Live%20Demo%20video%20dekha%2C%20mujhe%20bhi%20Digital%20Card%20banwana%20hai." target="_blank" rel="noopener noreferrer" class="btn-secondary px-5 py-2.5 rounded-xl text-sm font-semibold inline-flex items-center gap-2">
-          <i data-lucide="message-circle" class="w-4 h-4 text-emerald-400"></i>
-          <span>Order Now (₹499)</span>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Main Portfolio Showcase (All 20 Live Projects) -->
+  <!-- Main Portfolio Showcase: Wedding Cards ON TOP with Price + "Aisa hi chahiye" -->
   <main id="portfolioSection" class="max-w-6xl mx-auto px-4 py-12">
     <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
       <div>
-        <p class="text-xs font-bold uppercase tracking-widest text-[#D6B46F]">Complete Showcase</p>
-        <h2 class="font-display text-2xl sm:text-3xl font-bold text-white mt-0.5">All 20 Live Projects</h2>
+        <p class="text-xs font-bold uppercase tracking-widest text-[#D6B46F]">Live Interactive Showcase</p>
+        <h2 class="font-display text-2xl sm:text-3xl font-bold text-white mt-0.5">Wedding &amp; Event Card Designs</h2>
+        <p class="text-xs sm:text-sm text-[#D5C8E8] mt-1">Kisi bhi card ko kholkar live test karein aur pasand aaye to sidha <strong>"Aisa hi chahiye"</strong> dabaein.</p>
       </div>
 
-      <!-- Search Box with Clear Button -->
+      <!-- Search Box -->
       <div class="relative w-full sm:w-72">
         <i data-lucide="search" class="w-4 h-4 text-[#D6B46F]/80 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none"></i>
-        <input id="searchInput" type="text" placeholder="Search wedding, Jaipur, reels..."
-          class="w-full pl-9 pr-9 py-2.5 rounded-xl bg-[#1C112B] border border-[#D6B46F]/30 text-sm text-white placeholder-[#B8A7D2]/70 focus:outline-none focus:border-[#F2DC9B]" />
-        <button id="clearSearchBtn" type="button" aria-label="Clear search" class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 text-[#D5C8E8] hover:text-white p-1">
-          <i data-lucide="x" class="w-3.5 h-3.5"></i>
+        <input id="searchInput" type="text" placeholder="Search Punjabi, Jaipur, 3D..."
+          class="w-full min-h-[44px] pl-9 pr-9 py-2.5 rounded-xl bg-[#1C112B] border border-[#D6B46F]/30 text-sm text-white placeholder-[#B8A7D2]/70 focus:outline-none focus:border-[#F5E1A4]" />
+        <button id="clearSearchBtn" type="button" aria-label="Clear search" class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 text-[#D5C8E8] hover:text-white p-1.5">
+          <i data-lucide="x" class="w-4 h-4"></i>
         </button>
       </div>
     </div>
 
-    <!-- Category Filter Tabs with Live Counts -->
-    <div id="categoryTabs" class="flex gap-2 overflow-x-auto no-scrollbar pb-2 mb-6"></div>
+    <!-- Category Filter Tabs -->
+    <div id="categoryTabs" class="flex gap-2 overflow-x-auto no-scrollbar pb-2 mb-5"></div>
 
     <!-- Results Summary -->
     <p id="resultsSummary" class="text-xs text-[#D5C8E8] mb-4"></p>
@@ -391,120 +361,416 @@
     <!-- Empty State -->
     <div id="emptyState" class="hidden text-center py-12 glass-card rounded-2xl">
       <i data-lucide="folder-open" class="w-10 h-10 text-[#D6B46F]/70 mx-auto mb-2"></i>
-      <p class="text-sm text-[#D5C8E8]">Is filter se koi project nahi mila.</p>
-      <button type="button" onclick="window.selectCategory('All Work')" class="mt-3 btn-secondary px-4 py-2 rounded-xl text-xs font-semibold">Show All 20 Projects</button>
+      <p class="text-sm text-[#D5C8E8]">Is filter se koi design nahi mila.</p>
+      <button type="button" onclick="window.selectCategory('All Work')" class="mt-3 btn-secondary min-h-[44px] px-5 py-2 rounded-xl text-xs font-semibold">Show All Designs</button>
     </div>
+  </main>
 
-    <!-- Services & Order Section -->
-    <section id="orderSection" class="mt-14 glass-card rounded-3xl p-6 sm:p-8">
+  <!-- Live Invitation Video Demos Section -->
+  <section id="liveDemoSection" class="border-y border-[#D6B46F]/20 bg-gradient-to-b from-[#170E23] via-[#120B1F] to-[#0E0A1A] py-12 px-4">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-8">
+        <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-[#D6B46F]/15 border border-[#D6B46F]/45 text-[#F5E1A4] text-[11px] font-bold tracking-wider uppercase">
+          <i data-lucide="video" class="w-3.5 h-3.5 text-[#D6B46F]"></i>
+          Video Demos • Dekho Kaise Chalta Hai
+        </span>
+        <h2 class="font-display text-2xl sm:text-3xl font-bold text-white mt-2.5">
+          Invitation Video <span class="gold-text">Live Demos</span>
+        </h2>
+        <p class="text-sm text-[#D5C8E8] max-w-xl mx-auto mt-1.5">
+          WhatsApp Status aur Instagram Reel ke liye custom wedding invitation video demos.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <!-- Live Embedded Demo (Already included in website ZIP) -->
+        <article class="glass-card rounded-2xl overflow-hidden flex flex-col">
+          <div class="relative aspect-[9/16] bg-black overflow-hidden">
+            <video id="studioDemoVideo" autoplay muted loop playsinline controls preload="metadata" poster="./shaadi-card.jpg" class="w-full h-full object-cover">
+              <source src="./demo-card.mp4" type="video/mp4" />
+            </video>
+          </div>
+          <div class="p-4 flex flex-col flex-1">
+            <div class="flex items-center justify-between gap-2 mb-1.5">
+              <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-400/35">Live Video</span>
+              <span class="text-xs font-bold text-[#F5E1A4]">₹499 se</span>
+            </div>
+            <h3 class="font-display text-base font-bold text-white">Interactive Card Walkthrough</h3>
+            <div class="mt-3 flex gap-2">
+              <button type="button" onclick="toggleDemoSound()" id="demoSoundBtn" class="btn-secondary flex-1 min-h-[40px] px-2.5 rounded-xl text-[11px] font-semibold inline-flex items-center justify-center gap-1 cursor-pointer">
+                <i data-lucide="volume-2" class="w-3.5 h-3.5"></i>
+                <span>Awaaz On</span>
+              </button>
+              <a href="https://wa.me/919588146645?text=Namaste%20Lovely%20Singh!%20Mujhe%20Live%20Demo%20jaisa%20digital%20card%20chahiye." target="_blank" rel="noopener noreferrer"
+                 class="btn-wa flex-1 min-h-[40px] px-2.5 rounded-xl text-[11px] inline-flex items-center justify-center">
+                <span>Aisa hi chahiye</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- New 2027 Demo 1: Punjabi Anand Karaj (Simran & Kabir) -->
+        <article class="glass-card rounded-2xl overflow-hidden flex flex-col">
+          <div class="relative aspect-[9/16] bg-[#170E23] overflow-hidden group">
+            <video class="demo-optional-video w-full h-full object-cover hidden" muted loop playsinline controls preload="none" poster="./punjabi-shaadi-card.jpg" data-src="./demo-anand-karaj-simran-kabir.mp4"></video>
+            <img src="./punjabi-shaadi-card.jpg" alt="Punjabi Anand Karaj Simran & Kabir 2027 Invitation Video Demo" loading="lazy" class="demo-poster w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+            <div class="demo-overlay absolute inset-0 bg-gradient-to-t from-[#0E0A1A]/90 via-[#0E0A1A]/25 to-transparent flex flex-col justify-between p-3">
+              <span class="self-start px-2.5 py-0.5 rounded-full bg-[#D6B46F] text-[#140B22] text-[10px] font-extrabold">2027 NEW VIDEO</span>
+              <a href="https://wa.me/919588146645?text=Namaste%20Lovely%20Singh!%20Mujhe%20Punjabi%20Anand%20Karaj%20(Simran%20%26%20Kabir)%2060s%20Invitation%20Video%20demo%20bhejein." target="_blank" rel="noopener noreferrer"
+                 class="mx-auto mb-10 w-14 h-14 rounded-full bg-[#0E0A1A]/75 border-2 border-[#F5E1A4] flex items-center justify-center text-[#F5E1A4] shadow-xl hover:scale-110 transition" aria-label="Watch Punjabi Anand Karaj video demo on WhatsApp">
+                <i data-lucide="play" class="w-6 h-6 fill-[#F5E1A4]"></i>
+              </a>
+              <p class="text-[11px] text-[#FAF5E8] font-medium text-center">Tap to get 60s HD video on WhatsApp</p>
+            </div>
+          </div>
+          <div class="p-4 flex flex-col flex-1">
+            <div class="flex items-center justify-between gap-2 mb-1.5">
+              <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded-full bg-[#2B1742] text-[#F5E1A4] border border-[#D6B46F]/35">60s Video + QR</span>
+              <span class="text-xs font-bold text-[#F5E1A4]">₹1,499 Combo</span>
+            </div>
+            <h3 class="font-display text-base font-bold text-white flex-1">Punjabi Anand Karaj — Simran &amp; Kabir</h3>
+            <a href="https://wa.me/919588146645?text=Namaste%20Lovely%20Singh!%20Mujhe%20Punjabi%20Anand%20Karaj%20(Simran%20%26%20Kabir)%20jaisa%20video%20%2B%20card%20chahiye." target="_blank" rel="noopener noreferrer"
+               class="mt-3 btn-wa min-h-[40px] w-full rounded-xl text-[11px] inline-flex items-center justify-center gap-1.5">
+              <i data-lucide="message-circle" class="w-3.5 h-3.5"></i>
+              <span>Aisa hi chahiye</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- New 2027 Demo 2: Sacred Shiva-Parvati Rishikesh (Ananya & Shivam) -->
+        <article class="glass-card rounded-2xl overflow-hidden flex flex-col">
+          <div class="relative aspect-[9/16] bg-[#170E23] overflow-hidden group">
+            <video class="demo-optional-video w-full h-full object-cover hidden" muted loop playsinline controls preload="none" poster="./rishikesh-sacred-wedding.jpg" data-src="./demo-shiva-parvati-rishikesh.mp4"></video>
+            <img src="./rishikesh-sacred-wedding.jpg" alt="Sacred Shiva-Parvati Ananya & Shivam Wedding Video Demo" loading="lazy" class="demo-poster w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+            <div class="demo-overlay absolute inset-0 bg-gradient-to-t from-[#0E0A1A]/90 via-[#0E0A1A]/25 to-transparent flex flex-col justify-between p-3">
+              <span class="self-start px-2.5 py-0.5 rounded-full bg-[#D6B46F] text-[#140B22] text-[10px] font-extrabold">2027 NEW VIDEO</span>
+              <a href="https://wa.me/919588146645?text=Namaste%20Lovely%20Singh!%20Mujhe%20Sacred%20Shiva-Parvati%20(Ananya%20%26%20Shivam)%2060s%20Invitation%20Video%20demo%20bhejein." target="_blank" rel="noopener noreferrer"
+                 class="mx-auto mb-10 w-14 h-14 rounded-full bg-[#0E0A1A]/75 border-2 border-[#F5E1A4] flex items-center justify-center text-[#F5E1A4] shadow-xl hover:scale-110 transition" aria-label="Watch Shiva-Parvati video demo on WhatsApp">
+                <i data-lucide="play" class="w-6 h-6 fill-[#F5E1A4]"></i>
+              </a>
+              <p class="text-[11px] text-[#FAF5E8] font-medium text-center">Tap to get 60s HD video on WhatsApp</p>
+            </div>
+          </div>
+          <div class="p-4 flex flex-col flex-1">
+            <div class="flex items-center justify-between gap-2 mb-1.5">
+              <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded-full bg-[#2B1742] text-[#F5E1A4] border border-[#D6B46F]/35">60s Video + QR</span>
+              <span class="text-xs font-bold text-[#F5E1A4]">₹1,499 Combo</span>
+            </div>
+            <h3 class="font-display text-base font-bold text-white flex-1">Shiva-Parvati Theme — Ananya &amp; Shivam</h3>
+            <a href="https://wa.me/919588146645?text=Namaste%20Lovely%20Singh!%20Mujhe%20Shiva-Parvati%20(Ananya%20%26%20Shivam)%20jaisa%20video%20%2B%20card%20chahiye." target="_blank" rel="noopener noreferrer"
+               class="mt-3 btn-wa min-h-[40px] w-full rounded-xl text-[11px] inline-flex items-center justify-center gap-1.5">
+              <i data-lucide="message-circle" class="w-3.5 h-3.5"></i>
+              <span>Aisa hi chahiye</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- New 2027 Demo 3: Royal Rajasthani Heritage (Aarav & Ananya) -->
+        <article class="glass-card rounded-2xl overflow-hidden flex flex-col">
+          <div class="relative aspect-[9/16] bg-[#170E23] overflow-hidden group">
+            <video class="demo-optional-video w-full h-full object-cover hidden" muted loop playsinline controls preload="none" poster="./royal-rajasthani-card.jpg" data-src="./demo-royal-rajasthani-aarav-ananya.mp4"></video>
+            <img src="./royal-rajasthani-card.jpg" alt="Royal Rajasthani Aarav & Ananya Wedding Video Demo" loading="lazy" class="demo-poster w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+            <div class="demo-overlay absolute inset-0 bg-gradient-to-t from-[#0E0A1A]/90 via-[#0E0A1A]/25 to-transparent flex flex-col justify-between p-3">
+              <span class="self-start px-2.5 py-0.5 rounded-full bg-[#D6B46F] text-[#140B22] text-[10px] font-extrabold">2027 NEW VIDEO</span>
+              <a href="https://wa.me/919588146645?text=Namaste%20Lovely%20Singh!%20Mujhe%20Royal%20Rajasthani%20(Aarav%20%26%20Ananya)%2060s%20Invitation%20Video%20demo%20bhejein." target="_blank" rel="noopener noreferrer"
+                 class="mx-auto mb-10 w-14 h-14 rounded-full bg-[#0E0A1A]/75 border-2 border-[#F5E1A4] flex items-center justify-center text-[#F5E1A4] shadow-xl hover:scale-110 transition" aria-label="Watch Royal Rajasthani video demo on WhatsApp">
+                <i data-lucide="play" class="w-6 h-6 fill-[#F5E1A4]"></i>
+              </a>
+              <p class="text-[11px] text-[#FAF5E8] font-medium text-center">Tap to get 60s HD video on WhatsApp</p>
+            </div>
+          </div>
+          <div class="p-4 flex flex-col flex-1">
+            <div class="flex items-center justify-between gap-2 mb-1.5">
+              <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded-full bg-[#2B1742] text-[#F5E1A4] border border-[#D6B46F]/35">60s Video + QR</span>
+              <span class="text-xs font-bold text-[#F5E1A4]">₹1,499 Combo</span>
+            </div>
+            <h3 class="font-display text-base font-bold text-white flex-1">Royal Rajasthani — Aarav &amp; Ananya</h3>
+            <a href="https://wa.me/919588146645?text=Namaste%20Lovely%20Singh!%20Mujhe%20Royal%20Rajasthani%20(Aarav%20%26%20Ananya)%20jaisa%20video%20%2B%20card%20chahiye." target="_blank" rel="noopener noreferrer"
+               class="mt-3 btn-wa min-h-[40px] w-full rounded-xl text-[11px] inline-flex items-center justify-center gap-1.5">
+              <i data-lucide="message-circle" class="w-3.5 h-3.5"></i>
+              <span>Aisa hi chahiye</span>
+            </a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust Section 1: Verified Google Reviews (5.0★ / 16 Reviews) -->
+  <section id="reviewsSection" class="border-b border-[#D6B46F]/20 py-12 px-4">
+    <div class="max-w-5xl mx-auto">
+      <div class="glass-card rounded-3xl p-6 sm:p-8 text-center">
+        <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-emerald-500/15 border border-emerald-400/40 text-emerald-300 text-[11px] font-bold uppercase tracking-wider">
+          <i data-lucide="badge-check" class="w-3.5 h-3.5"></i>
+          Verified on Google Business Profile
+        </span>
+
+        <div class="mt-4 flex flex-col items-center">
+          <div class="font-display text-5xl sm:text-6xl font-bold gold-text leading-none">5.0</div>
+          <div class="text-amber-400 text-2xl tracking-wider mt-1.5" aria-label="5 out of 5 stars">★★★★★</div>
+          <p class="text-sm sm:text-base font-semibold text-white mt-2">16 Real Google Customer Reviews</p>
+          <p class="text-xs sm:text-sm text-[#D5C8E8] mt-1 max-w-lg">
+            Sirsa aur aas-paas ke parivaron aur businesses ke asli Google reviews directly Google Maps par dekhein.
+          </p>
+        </div>
+
+        <!-- Real Google Customer Reviews & Screenshots -->
+        <div class="mt-7 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-left">
+          <div class="rounded-2xl bg-[#160D24] border border-[#D6B46F]/35 overflow-hidden flex flex-col hover:border-[#F5E1A4] transition cursor-pointer" onclick="openImageModal('./review-raman.jpg', 'Google Review — Raman Kamboj')">
+            <div class="bg-white p-1.5">
+              <img src="./review-raman.jpg" alt="Google 5-star review screenshot from Raman Kamboj" loading="lazy" class="w-full h-auto rounded-lg block" />
+            </div>
+            <div class="p-3.5">
+              <div class="flex items-center justify-between text-[11px]">
+                <span class="font-bold text-[#F5E1A4]">Raman Kamboj</span>
+                <span class="text-amber-400">★★★★★</span>
+              </div>
+              <p class="text-xs text-[#EFE9FA] mt-1">"Excellent work 👍 Very Super fast service"</p>
+            </div>
+          </div>
+
+          <div class="rounded-2xl bg-[#160D24] border border-[#D6B46F]/35 overflow-hidden flex flex-col hover:border-[#F5E1A4] transition cursor-pointer" onclick="openImageModal('./review-sandeep.jpg', 'Google Review — Sandeep Kumar Suthar')">
+            <div class="bg-white p-1.5">
+              <img src="./review-sandeep.jpg" alt="Google 5-star review screenshot from Sandeep Kumar Suthar" loading="lazy" class="w-full h-auto rounded-lg block" />
+            </div>
+            <div class="p-3.5">
+              <div class="flex items-center justify-between text-[11px]">
+                <span class="font-bold text-[#F5E1A4]">Sandeep Kumar Suthar</span>
+                <span class="text-amber-400">★★★★★</span>
+              </div>
+              <p class="text-xs text-[#EFE9FA] mt-1">"Excellent lovely work hard"</p>
+            </div>
+          </div>
+
+          <div class="rounded-2xl bg-[#160D24] border border-[#D6B46F]/35 overflow-hidden flex flex-col hover:border-[#F5E1A4] transition cursor-pointer" onclick="openImageModal('./review-yogesh.jpg', 'Google Review — yogesh k')">
+            <div class="bg-white p-1.5">
+              <img src="./review-yogesh.jpg" alt="Google 5-star review screenshot from yogesh k" loading="lazy" class="w-full h-auto rounded-lg block" />
+            </div>
+            <div class="p-3.5">
+              <div class="flex items-center justify-between text-[11px]">
+                <span class="font-bold text-[#F5E1A4]">yogesh k</span>
+                <span class="text-amber-400">★★★★★</span>
+              </div>
+              <p class="text-xs text-[#EFE9FA] mt-1">"Exelant"</p>
+            </div>
+          </div>
+
+          <div class="rounded-2xl bg-[#160D24] border border-[#D6B46F]/35 overflow-hidden flex flex-col hover:border-[#F5E1A4] transition cursor-pointer" onclick="openImageModal('./review-karan.jpg', 'Google Review — Karan Kamboj')">
+            <div class="bg-white p-1.5">
+              <img src="./review-karan.jpg" alt="Google 5-star review screenshot from Karan Kamboj" loading="lazy" class="w-full h-auto rounded-lg block" />
+            </div>
+            <div class="p-3.5">
+              <div class="flex items-center justify-between text-[11px]">
+                <span class="font-bold text-[#F5E1A4]">Karan Kamboj</span>
+                <span class="text-amber-400">★★★★★</span>
+              </div>
+              <p class="text-xs text-[#EFE9FA] mt-1">5-star verified Google review (tap to zoom)</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-7 flex flex-wrap items-center justify-center gap-3">
+          <a href="https://www.google.com/maps/place//data=!4m2!3m1!1s0x6e0d066b34b60257:0xbfca26c3953fbfb1" target="_blank" rel="noopener noreferrer"
+             class="btn-primary min-h-[48px] px-6 py-3 rounded-xl text-sm inline-flex items-center gap-2">
+            <i data-lucide="external-link" class="w-4 h-4"></i>
+            <span>Sabhi 16 Google Reviews Dekhein</span>
+          </a>
+          <a href="https://wa.me/919588146645?text=Namaste%20Lovely%20Singh!%20Please%20real%20customer%20reviews%20ke%20screenshots%20aur%20sample%20cards%20bhejein." target="_blank" rel="noopener noreferrer"
+             class="btn-secondary min-h-[48px] px-6 py-3 rounded-xl text-sm font-semibold inline-flex items-center gap-2">
+            <i data-lucide="message-circle" class="w-4 h-4 text-emerald-400"></i>
+            <span>Screenshots WhatsApp par Maangein</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust Section 2: 3-Step Order Process -->
+  <section id="stepsSection" class="border-b border-[#D6B46F]/20 py-12 px-4">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center mb-8">
+        <p class="text-xs font-bold uppercase tracking-widest text-[#D6B46F]">Easy 3-Step Process</p>
+        <h2 class="font-display text-2xl sm:text-3xl font-bold text-white mt-1">Order Kaise Karein?</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+        <div class="glass-card rounded-2xl p-6 text-center">
+          <div class="mx-auto w-12 h-12 rounded-2xl bg-[#D6B46F]/20 border border-[#D6B46F]/55 flex items-center justify-center font-display text-xl font-bold text-[#F5E1A4]">1</div>
+          <h3 class="font-display text-lg font-bold text-white mt-4">Details Bhejein</h3>
+          <p class="text-xs sm:text-sm text-[#D5C8E8] mt-1.5 leading-relaxed">
+            WhatsApp par pasandida design, couple/family names, function date, venue aur photos bhejein.
+          </p>
+        </div>
+
+        <div class="glass-card rounded-2xl p-6 text-center">
+          <div class="mx-auto w-12 h-12 rounded-2xl bg-[#D6B46F]/20 border border-[#D6B46F]/55 flex items-center justify-center font-display text-xl font-bold text-[#F5E1A4]">2</div>
+          <h3 class="font-display text-lg font-bold text-white mt-4">Preview Dekhein</h3>
+          <p class="text-xs sm:text-sm text-[#D5C8E8] mt-1.5 leading-relaxed">
+            24–48 ghante me apne phone par live preview link check karein. Free changes karwayein.
+          </p>
+        </div>
+
+        <div class="glass-card rounded-2xl p-6 text-center">
+          <div class="mx-auto w-12 h-12 rounded-2xl bg-emerald-500/20 border border-emerald-400/55 flex items-center justify-center font-display text-xl font-bold text-emerald-300">3</div>
+          <h3 class="font-display text-lg font-bold text-white mt-4">Payment Karke Link Paayein</h3>
+          <p class="text-xs sm:text-sm text-[#D5C8E8] mt-1.5 leading-relaxed">
+            Pasand aane ke baad payment complete karein aur final live link turant family ko share karein.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust Section 3: Short FAQ -->
+  <section id="faqSection" class="border-b border-[#D6B46F]/20 py-12 px-4">
+    <div class="max-w-3xl mx-auto">
+      <div class="text-center mb-7">
+        <p class="text-xs font-bold uppercase tracking-widest text-[#D6B46F]">Common Questions</p>
+        <h2 class="font-display text-2xl sm:text-3xl font-bold text-white mt-1">Chhota FAQ</h2>
+      </div>
+
+      <div class="space-y-3">
+        <details class="glass-card rounded-2xl p-4 sm:p-5 group" open>
+          <summary class="flex items-center justify-between gap-3 cursor-pointer font-semibold text-sm sm:text-base text-white list-none">
+            <span>1. Advance kitna dena hota hai?</span>
+            <i data-lucide="chevron-down" class="faq-chevron w-4 h-4 text-[#D6B46F] shrink-0"></i>
+          </summary>
+          <p class="text-xs sm:text-sm text-[#D5C8E8] mt-2.5 leading-relaxed">
+            Kaam shuru karne ke liye sirf 50% advance booking token liya jata hai (UPI/PhonePe/GPay). Baaki payment aap apna live card preview dekhne aur approve karne ke baad karte hain.
+          </p>
+        </details>
+
+        <details class="glass-card rounded-2xl p-4 sm:p-5 group">
+          <summary class="flex items-center justify-between gap-3 cursor-pointer font-semibold text-sm sm:text-base text-white list-none">
+            <span>2. Kitne changes (edits) free milte hain?</span>
+            <i data-lucide="chevron-down" class="faq-chevron w-4 h-4 text-[#D6B46F] shrink-0"></i>
+          </summary>
+          <p class="text-xs sm:text-sm text-[#D5C8E8] mt-2.5 leading-relaxed">
+            ₹499 pack me <strong>2 edits</strong>, ₹999 Royal pack me <strong>3 edits</strong>, aur ₹1,499 Combo pack (Card + Video) me <strong>5 edits</strong> bilkul free hain (naam, time, spelling, ya venue correction).
+          </p>
+        </details>
+
+        <details class="glass-card rounded-2xl p-4 sm:p-5 group">
+          <summary class="flex items-center justify-between gap-3 cursor-pointer font-semibold text-sm sm:text-base text-white list-none">
+            <span>3. Card ka link kab tak live rahega?</span>
+            <i data-lucide="chevron-down" class="faq-chevron w-4 h-4 text-[#D6B46F] shrink-0"></i>
+          </summary>
+          <p class="text-xs sm:text-sm text-[#D5C8E8] mt-2.5 leading-relaxed">
+            ₹499 aur ₹999 wedding/event cards <strong>6 mahine</strong> tak aur ₹1,499 Combo card (Website + Video) poore <strong>12 mahine</strong> tak live rehta hai. Digital Business Cards bhi 12 mahine live rehte hain.
+          </p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick Order Form Section -->
+  <section id="orderSection" class="max-w-5xl mx-auto px-4 py-12">
+    <div class="glass-card rounded-3xl p-6 sm:p-8">
       <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
         <div>
-          <p class="text-xs font-bold uppercase tracking-widest text-[#D6B46F]">Book A Service</p>
-          <h2 class="font-display text-2xl sm:text-3xl font-bold text-white mt-1">Apna Custom Project Banwayein</h2>
+          <p class="text-xs font-bold uppercase tracking-widest text-[#D6B46F]">Ready To Start?</p>
+          <h2 class="font-display text-2xl sm:text-3xl font-bold text-white mt-1">Apna Card Aaj Hi Book Karein</h2>
           <p class="text-sm text-[#D5C8E8] mt-2 leading-relaxed">
-            Interactive Web Shaadi Card, Festive 2027 Card, AI Product Ads, Reels Editing ya YouTube Thumbnails — seedha WhatsApp ya Email par order karein.
+            Short details bhar kar seedha WhatsApp par send karein — ham turant aapko best theme suggestions aur exact timeline batayenge.
           </p>
-
-          <div class="mt-5 space-y-2.5 text-xs text-[#FAF5E8]">
-            <div class="flex items-center gap-2.5">
-              <i data-lucide="check-circle-2" class="w-4 h-4 text-[#D6B46F] shrink-0"></i>
-              <span>Interactive Web Shaadi Cards (Countdown, Maps, Music &amp; RSVP)</span>
-            </div>
-            <div class="flex items-center gap-2.5">
-              <i data-lucide="check-circle-2" class="w-4 h-4 text-[#D6B46F] shrink-0"></i>
-              <span>AI Product Ads, VFX &amp; 9:16 Reels Editing</span>
-            </div>
-            <div class="flex items-center gap-2.5">
-              <i data-lucide="check-circle-2" class="w-4 h-4 text-[#D6B46F] shrink-0"></i>
-              <span>YouTube Thumbnails &amp; Studio Photo Makeovers</span>
-            </div>
-            <div class="flex items-center gap-2.5">
-              <i data-lucide="check-circle-2" class="w-4 h-4 text-[#D6B46F] shrink-0"></i>
-              <span>Refer a Friend &amp; Earn ₹200 Cashback on ₹999 Wedding Cards</span>
-            </div>
+          <div class="mt-5 space-y-2 text-xs sm:text-sm text-[#FAF5E8]">
+            <p class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0"></i><span>24–48 Ghante me Fast Preview</span></p>
+            <p class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0"></i><span>Refer a Friend &amp; Get ₹200 Cashback on ₹999+ Cards</span></p>
+            <p class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0"></i><span>Direct Creator Support (Sirsa, Haryana)</span></p>
           </div>
         </div>
 
         <form id="orderForm" class="space-y-3 bg-[#120A20]/90 p-5 rounded-2xl border border-[#D6B46F]/28">
           <div>
-            <label for="clientName" class="block text-xs font-semibold text-[#F2DC9B] mb-1">Your Name</label>
+            <label for="clientName" class="block text-xs font-semibold text-[#F5E1A4] mb-1">Aapka Naam</label>
             <input id="clientName" type="text" required placeholder="e.g. Rohit Sharma"
-              class="w-full px-3.5 py-2.5 rounded-xl bg-[#1E1230] border border-[#9A6CD6]/35 text-sm text-white placeholder-[#B8A7D2]/60 focus:outline-none focus:border-[#D6B46F]" />
+              class="w-full min-h-[44px] px-3.5 py-2.5 rounded-xl bg-[#1E1230] border border-[#9A6CD6]/35 text-sm text-white placeholder-[#B8A7D2]/60 focus:outline-none focus:border-[#D6B46F]" />
           </div>
           <div>
-            <label for="serviceType" class="block text-xs font-semibold text-[#F2DC9B] mb-1">Select Service</label>
+            <label for="serviceType" class="block text-xs font-semibold text-[#F5E1A4] mb-1">Package Chunein</label>
             <select id="serviceType"
-              class="w-full px-3.5 py-2.5 rounded-xl bg-[#1E1230] border border-[#9A6CD6]/35 text-sm text-white focus:outline-none focus:border-[#D6B46F]">
-              <option value="Interactive Web Shaadi Card (₹999)">Interactive Web Shaadi Card (₹999)</option>
-              <option value="Festive / Event Digital Card (₹499)">Festive / Event Digital Card (₹499)</option>
-              <option value="AI Video / Reels Editing">AI Video / Reels Editing</option>
-              <option value="YouTube Thumbnail Design">YouTube Thumbnail Design</option>
+              class="w-full min-h-[44px] px-3.5 py-2.5 rounded-xl bg-[#1E1230] border border-[#9A6CD6]/35 text-sm text-white focus:outline-none focus:border-[#D6B46F]">
+              <option value="₹999 Royal Wedding Card (Most Popular)">₹999 Royal Wedding Card (Most Popular)</option>
+              <option value="₹499 Starter Digital Card">₹499 Starter Digital Card</option>
+              <option value="₹1,499 Combo (Website Card + Invitation Video)">₹1,499 Combo (Website Card + Invitation Video)</option>
               <option value="Digital Business Visiting Card">Digital Business Visiting Card</option>
+              <option value="AI Video / Reels Editing">AI Video / Reels Editing</option>
             </select>
           </div>
           <div>
-            <label for="clientDetails" class="block text-xs font-semibold text-[#F2DC9B] mb-1">Project Details</label>
-            <textarea id="clientDetails" rows="2" required placeholder="Event date, couple name, ya requirement likhein..."
+            <label for="clientDetails" class="block text-xs font-semibold text-[#F5E1A4] mb-1">Shaadi Date / Requirement</label>
+            <textarea id="clientDetails" rows="2" required placeholder="Couple name, event date, city ya pasandida card likhein..."
               class="w-full px-3.5 py-2.5 rounded-xl bg-[#1E1230] border border-[#9A6CD6]/35 text-sm text-white placeholder-[#B8A7D2]/60 focus:outline-none focus:border-[#D6B46F]"></textarea>
           </div>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-1">
-            <button type="button" id="whatsappOrderBtn" class="w-full py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-emerald-500 hover:bg-emerald-400 text-[#07150F] inline-flex items-center justify-center gap-1.5 transition cursor-pointer">
+            <button type="button" id="whatsappOrderBtn" class="btn-wa w-full min-h-[48px] rounded-xl text-sm inline-flex items-center justify-center gap-1.5 cursor-pointer">
               <i data-lucide="message-circle" class="w-4 h-4"></i>
-              <span>Order on WhatsApp</span>
+              <span>WhatsApp Order ke liye</span>
             </button>
-            <button type="submit" class="btn-primary w-full py-2.5 rounded-xl text-xs sm:text-sm inline-flex items-center justify-center gap-1.5 cursor-pointer">
-              <i data-lucide="mail" class="w-4 h-4"></i>
+            <button type="submit" class="btn-secondary w-full min-h-[48px] rounded-xl text-sm font-semibold inline-flex items-center justify-center gap-1.5 cursor-pointer">
+              <i data-lucide="mail" class="w-4 h-4 text-[#F5E1A4]"></i>
               <span>Send on Email</span>
             </button>
           </div>
         </form>
       </div>
-    </section>
-  </main>
+    </div>
+  </section>
 
   <!-- Footer -->
   <footer class="border-t border-[#D6B46F]/25 bg-[#120A20] py-8 px-4 text-center text-xs text-[#D5C8E8]">
     <div class="max-w-4xl mx-auto flex flex-col items-center gap-2.5">
       <img src="./logo-icon.png" alt="LS Emblem" class="w-11 h-11 rounded-xl border border-[#D6B46F]/50 object-cover shadow" />
-      <p class="font-semibold text-[#F2DC9B] text-sm">Lovely Singh Creations</p>
-      <p class="text-[#C8B8DF]">Interactive Digital Cards • AI Video Editing • Thumbnails &amp; Branding</p>
+      <p class="font-semibold text-[#F5E1A4] text-sm">Lovely Singh Creations</p>
+      <p class="text-[#C8B8DF]">Interactive Shaadi Cards • 3D Wedding Videos • AI Video Editing</p>
       <p class="mt-1 flex flex-wrap items-center justify-center gap-3">
-        <a href="https://wa.me/919588146645?text=Namaste%20Lovely%20Singh!%20Mujhe%20ek%20Digital%20Card%20ya%20Project%20banwana%20hai." target="_blank" rel="noopener noreferrer" class="underline font-semibold text-emerald-400 hover:text-emerald-300">WhatsApp Order</a>
+        <a href="https://wa.me/919588146645?text=Namaste%20Lovely%20Singh!%20Mujhe%20Shaadi%20card%20banwana%20hai." target="_blank" rel="noopener noreferrer" class="underline font-semibold text-emerald-400">WhatsApp Order</a>
         <span>•</span>
-        <a href="mailto:lovely81080singh@gmail.com?subject=Project%20Order" class="underline text-[#EFE9FA] hover:text-[#F2DC9B]">lovely81080singh@gmail.com</a>
+        <a href="https://www.google.com/maps/place//data=!4m2!3m1!1s0x6e0d066b34b60257:0xbfca26c3953fbfb1" target="_blank" rel="noopener noreferrer" class="underline text-[#F5E1A4]">Google Reviews (5.0★)</a>
         <span>•</span>
-        <a href="https://instagram.com/lovelysingh81080" target="_blank" rel="noopener noreferrer" class="underline text-pink-300 hover:text-pink-200">@lovelysingh81080</a>
+        <a href="mailto:lovely81080singh@gmail.com?subject=Shaadi%20Card%20Order" class="underline text-[#EFE9FA]">lovely81080singh@gmail.com</a>
+        <span>•</span>
+        <a href="https://instagram.com/lovelysingh81080" target="_blank" rel="noopener noreferrer" class="underline text-pink-300">@lovelysingh81080</a>
       </p>
       <p class="text-[11px] text-[#9E8CB8] mt-1">&copy; 2026–2027 Lovely Singh Creations • Sirsa, Haryana</p>
     </div>
   </footer>
 
-  <!-- Lightbox Preview Modal -->
-  <div id="previewModal" class="fixed inset-0 z-50 hidden bg-black/82 backdrop-blur-sm flex items-center justify-center p-4">
-    <div class="glass-card w-full max-w-lg rounded-3xl overflow-hidden shadow-2xl border border-[#D6B46F]/45">
+  <!-- Sticky Mobile Bottom Order Bar -->
+  <div class="sm:hidden fixed bottom-0 inset-x-0 z-40 bg-[#0E0A1A]/96 backdrop-blur-md border-t border-[#D6B46F]/35 px-4 py-2.5">
+    <a href="https://wa.me/919588146645?text=Namaste%20Lovely%20Singh!%20Mujhe%20Shaadi%20ka%20digital%20invite%20card%20banwana%20hai." target="_blank" rel="noopener noreferrer"
+       class="btn-wa w-full min-h-[48px] rounded-xl text-sm inline-flex items-center justify-center gap-2">
+      <i data-lucide="message-circle" class="w-4 h-4"></i>
+      <span>WhatsApp Order ke liye (₹499 se)</span>
+    </a>
+  </div>
+
+  <!-- Preview Modal -->
+  <div id="previewModal" class="fixed inset-0 z-50 hidden bg-black/84 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="previewTitle">
+    <div class="glass-card w-full max-w-lg rounded-3xl overflow-hidden shadow-2xl border border-[#D6B46F]/50">
       <div class="relative aspect-[16/9] bg-[#170E23]">
         <img id="previewImg" src="" alt="Project Preview" class="w-full h-full object-cover" />
-        <button id="closePreviewBtn" type="button" aria-label="Close preview" class="absolute top-3 right-3 p-2 rounded-full bg-black/65 text-white hover:bg-black transition cursor-pointer">
+        <button id="closePreviewBtn" type="button" aria-label="Close preview" class="absolute top-3 right-3 w-10 h-10 rounded-full bg-black/70 text-white hover:bg-black flex items-center justify-center cursor-pointer">
           <i data-lucide="x" class="w-4 h-4"></i>
         </button>
       </div>
       <div class="p-5">
         <div class="flex items-center gap-2 flex-wrap">
-          <span id="previewCategory" class="text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-[#2B1742] text-[#F2DC9B] border border-[#D6B46F]/35"></span>
-          <span id="previewTag" class="text-[11px] font-semibold px-2.5 py-1 rounded-full bg-[#D6B46F]/15 text-[#F2DC9B]"></span>
+          <span id="previewCategory" class="text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-[#2B1742] text-[#F5E1A4] border border-[#D6B46F]/35"></span>
+          <span id="previewPrice" class="text-[11px] font-extrabold px-2.5 py-1 rounded-full bg-[#D6B46F] text-[#140B22]"></span>
         </div>
         <h3 id="previewTitle" class="font-display text-xl font-bold text-white mt-2.5"></h3>
         <p id="previewDesc" class="text-sm text-[#D5C8E8] mt-1.5 leading-relaxed"></p>
-        <div class="mt-5 flex flex-wrap gap-2.5">
+        <div class="mt-5 grid grid-cols-1 sm:grid-cols-2 gap-2.5">
           <a id="previewLinkBtn" href="#" target="_blank" rel="noopener noreferrer"
-            class="btn-primary flex-1 py-2.5 px-4 rounded-xl text-xs inline-flex items-center justify-center gap-1.5">
+             class="btn-primary min-h-[44px] py-2.5 px-4 rounded-xl text-xs inline-flex items-center justify-center gap-1.5">
             <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
             <span>Open Live Demo</span>
           </a>
           <a id="previewOrderBtn" href="#" target="_blank" rel="noopener noreferrer"
-            class="btn-secondary py-2.5 px-4 rounded-xl text-xs font-semibold inline-flex items-center justify-center gap-1.5">
-            <i data-lucide="message-circle" class="w-3.5 h-3.5 text-emerald-400"></i>
-            <span>Order Similar</span>
+             class="btn-wa min-h-[44px] py-2.5 px-4 rounded-xl text-xs inline-flex items-center justify-center gap-1.5">
+            <i data-lucide="message-circle" class="w-3.5 h-3.5"></i>
+            <span>Aisa hi chahiye</span>
           </a>
         </div>
       </div>
@@ -512,199 +778,240 @@
   </div>
 
   <!-- Toast -->
-  <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 hidden px-4 py-2.5 rounded-full bg-[#21122F] text-[#F2DC9B] text-xs font-semibold border border-[#D6B46F]/55 shadow-xl whitespace-nowrap"></div>
+  <div id="toast" class="fixed bottom-20 sm:bottom-6 left-1/2 -translate-x-1/2 z-50 hidden px-4 py-2.5 rounded-full bg-[#21122F] text-[#F5E1A4] text-xs font-semibold border border-[#D6B46F]/55 shadow-xl whitespace-nowrap"></div>
 
   <script>
+    // Wedding cards placed FIRST for maximum conversion.
     const PROJECTS = [
       {
-        id: "p2027_1",
-        category: "Web Invites & Cards",
-        title: "Merry Christmas Interactive Card",
-        desc: "Falling snow, tap-to-open gift gate, 3 built-in melodies + custom MP3 upload, scratch-to-reveal surprise, photo frame, 15s voice wish, WhatsApp share link & 1080×1920 Status PNG download.",
-        image: "./christmas-card.jpg",
-        link: "./christmas-card.html",
-        tag: "New Festive"
+        id: "w_royal_express",
+        category: "Wedding & Event Cards",
+        title: "The Royal Express 3D Train — Kabir & Naina",
+        price: "₹1,499 Combo",
+        badge: "New 3D Train",
+        desc: "3D split-flap Departure Board dates, glowing moving train-light rail track, ON TIME badges, flip-open venue cards & Royal Purple LS branding.",
+        image: "./royal-express-train.jpg",
+        link: "https://wa.me/919588146645?text=Namaste%20Lovely%20Singh!%20Mujhe%20The%20Royal%20Express%203D%20Train%20(Kabir%20%26%20Naina)%20ka%20live%20demo%20link%20bhejein."
       },
       {
-        id: "p2027_2",
-        category: "Web Invites & Cards",
-        title: "Happy New Year 2027 Luxury Card",
-        desc: "Rotating golden rays & 2027 medallion gate, fireworks, live countdown, champagne toast, 2027 Goals Capsule, song changer, scratch blessing, photo memory slot, voice wish & Status PNG export.",
-        image: "./new-year-2027-card.jpg",
-        link: "./new-year-2027-card.html",
-        tag: "2027 Trending"
+        id: "w_south_walkin",
+        category: "Wedding & Event Cards",
+        title: "South Indian 3D Walk-in Temple — Anirudh & Meenakshi",
+        price: "₹1,499 Combo",
+        badge: "New 3D Temple",
+        desc: "Sky-lantern entry, gopuram hero, velvet family banners, Light the Lamp date reveal, 3D flip cards, banana-leaf feast & Float a Lamp finale.",
+        image: "./south-indian-walkin-temple.jpg",
+        link: "https://wa.me/919588146645?text=Namaste%20Lovely%20Singh!%20Mujhe%20South%20Indian%203D%20Walk-in%20Temple%20(Anirudh%20%26%20Meenakshi)%20ka%20live%20demo%20link%20bhejein."
       },
       {
-        id: "p2027_jaipur",
-        category: "Web Invites & Cards",
-        title: "Jaipur Royal Wedding — Aarav & Naina",
-        desc: "Royal pink-city Hindi wedding invitation (शुभ विवाह — आरव एवं नैना) with floral palace visuals, music, full event schedule, gallery, live map & WhatsApp RSVP.",
-        image: "./jaipur-royal-wedding.jpg",
-        link: "./jaipur_royal_wedding_invitation.html",
-        tag: "Jaipur ₹999"
+        id: "w_udaipur_lovebirds",
+        category: "Wedding & Event Cards",
+        title: "Udaipur Pastel Lovebirds — Riya & Siddharth",
+        price: "₹999",
+        badge: "New Lovebirds",
+        desc: "Cute lovebirds swing entry (Tap the Heart Ganesh ji reveal), lakeside palace hero, heart-circled Feb 2027 calendar, Polaroid stack & live Udaipur map.",
+        image: "./udaipur-pastel-lovebirds.jpg",
+        link: "https://wa.me/919588146645?text=Namaste%20Lovely%20Singh!%20Mujhe%20Udaipur%20Pastel%20Lovebirds%20(Riya%20%26%20Siddharth)%20ka%20live%20demo%20link%20bhejein."
       },
       {
-        id: "p2027_jodhpur",
-        category: "Web Invites & Cards",
-        title: "Jodhpur Potli Wedding — Diya & Vivaan",
-        desc: "Handcrafted watercolor Potli theme wedding invitation featuring royal Rajasthani elephants, Save the Date countdown, celebration timeline, gallery & RSVP.",
-        image: "./jodhpur-potli-wedding.jpg",
-        link: "./jodhpur_potli_wedding_invitation.html",
-        tag: "Jodhpur ₹999"
+        id: "w_ambala_ribbon",
+        category: "Wedding & Event Cards",
+        title: "Ambala Satin-Ribbon Wedding Invite",
+        price: "₹999",
+        badge: "New Ribbon",
+        desc: "Frosted peach vellum & burgundy satin bow unwrap intro, moving heart Jan 2027 calendar, custom music & separate live Ambala venue map pins.",
+        image: "./ambala-satin-ribbon.jpg",
+        link: "https://wa.me/919588146645?text=Namaste%20Lovely%20Singh!%20Mujhe%20Ambala%20Satin-Ribbon%20Wedding%20Invite%20ka%20live%20demo%20link%20bhejein."
       },
       {
-        id: "p2027_patiala",
-        category: "Web Invites & Cards",
-        title: "Patiala Ribbon Anand Karaj — Harneet & Angad",
-        desc: "Elegant Punjabi Anand Karaj digital card with interactive ribbon opening, family blessings, Save the Date, celebration details & wedding album gallery.",
-        image: "./patiala-ribbon-wedding.jpg",
-        link: "./patiala_ribbon_wedding_invitation.html",
-        tag: "Patiala ₹999"
-      },
-      {
-        id: "p2027_rishikesh",
-        category: "Web Invites & Cards",
-        title: "Rishikesh Sacred Wedding — Ananya & Shivam",
-        desc: "Cinematic Shiva-Parvati sacred theme wedding website at Taj Rishikesh with divine highlight film section, dress code guide, rituals schedule & live RSVP.",
-        image: "./rishikesh-sacred-wedding.jpg",
-        link: "./rishikesh_shiva_parvati_wedding_invitation.html",
-        tag: "Sacred ₹999"
-      },
-      {
-        id: "p999_1",
-        category: "Web Invites & Cards",
+        id: "w_punjabi_simran",
+        category: "Wedding & Event Cards",
         title: "Punjabi Anand Karaj — Simran & Kabir",
-        desc: "2027 Trending invite with lovebirds silk curtain opening, flying bird 17 April 2027 stamp, golden shutter reveal, live map, countdown & RSVP.",
+        price: "₹999",
+        badge: "2027 Trending",
+        desc: "Silk curtain opening, 17 April 2027 stamp, Haldi-Mehndi-Jaago schedule, golden shutter reveal, live map, countdown & WhatsApp RSVP.",
         image: "./punjabi-shaadi-card.jpg",
-        link: "./punjabi-shaadi-card.html",
-        tag: "₹999 Pack"
+        link: "./punjabi-shaadi-card.html"
       },
       {
-        id: "p999_2",
-        category: "Web Invites & Cards",
-        title: "Royal Rajasthani Palace Invite",
-        desc: "Peacock archway intro, sunset palace reveal, golden date shutters, scratch card, gallery, live map & RSVP. Refer & earn ₹200 cashback!",
+        id: "w_rishikesh",
+        category: "Wedding & Event Cards",
+        title: "Rishikesh Shiva-Parvati — Ananya & Shivam",
+        price: "₹1,499 Combo",
+        badge: "Sacred 3D",
+        desc: "Cinematic Shiva-Parvati theme at Taj Rishikesh with divine highlight film section, dress code, rituals schedule & live RSVP.",
+        image: "./rishikesh-sacred-wedding.jpg",
+        link: "./rishikesh_shiva_parvati_wedding_invitation.html"
+      },
+      {
+        id: "w_royal_rajasthani",
+        category: "Wedding & Event Cards",
+        title: "Royal Rajasthani Palace — Aarav & Ananya",
+        price: "₹999",
+        badge: "Sirsa Hit",
+        desc: "Peacock archway intro, sunset palace reveal, golden date shutters, scratch card, gallery, live map & WhatsApp RSVP.",
         image: "./royal-rajasthani-card.jpg",
-        link: "./royal-rajasthani-wedding-card.html",
-        tag: "₹999 Pack"
+        link: "./royal-rajasthani-wedding-card.html"
       },
       {
-        id: "p999_3",
-        category: "Web Invites & Cards",
-        title: "Royal Wedding Highlight Film Card",
-        desc: "Rising serif name reveal, palace walk, portraits, polaroid gallery, auto-playing highlight film player, venue tabs & live countdown timer.",
-        image: "./royal-wedding-film.jpg",
-        link: "./royal-wedding-card.html",
-        tag: "₹999 Pack"
-      },
-      {
-        id: "p999_4",
-        category: "Web Invites & Cards",
+        id: "w_south_3d",
+        category: "Wedding & Event Cards",
         title: "3D South Indian Temple Engagement",
-        desc: "Story tour opening, Meera & Arjun scenes, emerald lotus pond card, live countdown, RSVP modal & interactive Street/Satellite map.",
+        price: "₹1,499 Combo",
+        badge: "3D Tour",
+        desc: "Story tour opening, temple scenes, emerald lotus pond card, live countdown, RSVP modal & interactive Street/Satellite map.",
         image: "./south-indian-engagement.jpg",
-        link: "./south-indian-engagement-card.html",
-        tag: "₹999 Pack"
+        link: "./south-indian-engagement-card.html"
       },
       {
-        id: "p1",
-        category: "Web Invites & Cards",
-        title: "Royal Interactive Web Shaadi Card",
-        desc: "Mobile-first digital wedding invitation with live countdown, Google Maps venue button, WhatsApp RSVP & custom Royal Shehnai music.",
+        id: "w_jaipur",
+        category: "Wedding & Event Cards",
+        title: "Jaipur Royal Wedding — Aarav & Naina",
+        price: "₹999",
+        badge: "Jaipur Theme",
+        desc: "Royal pink-city Hindi wedding invitation (शुभ विवाह — आरव एवं नैना) with floral palace visuals, music, schedule, gallery & live map.",
+        image: "./jaipur-royal-wedding.jpg",
+        link: "./jaipur_royal_wedding_invitation.html"
+      },
+      {
+        id: "w_jodhpur",
+        category: "Wedding & Event Cards",
+        title: "Jodhpur Potli Wedding — Diya & Vivaan",
+        price: "₹999",
+        badge: "Potli Theme",
+        desc: "Handcrafted watercolor Potli theme wedding invitation featuring royal elephants, Save the Date countdown, gallery & RSVP.",
+        image: "./jodhpur-potli-wedding.jpg",
+        link: "./jodhpur_potli_wedding_invitation.html"
+      },
+      {
+        id: "w_patiala",
+        category: "Wedding & Event Cards",
+        title: "Patiala Ribbon Anand Karaj — Harneet & Angad",
+        price: "₹999",
+        badge: "Ribbon Open",
+        desc: "Elegant Punjabi Anand Karaj card with interactive ribbon opening, family blessings, Save the Date, schedule & wedding gallery.",
+        image: "./patiala-ribbon-wedding.jpg",
+        link: "./patiala_ribbon_wedding_invitation.html"
+      },
+      {
+        id: "w_royal_film",
+        category: "Wedding & Event Cards",
+        title: "Royal Wedding Highlight Film Card",
+        price: "₹999",
+        badge: "Film Player",
+        desc: "Rising serif name reveal, palace walk, portraits, polaroid gallery, highlight film player, venue tabs & countdown timer.",
+        image: "./royal-wedding-film.jpg",
+        link: "./royal-wedding-card.html"
+      },
+      {
+        id: "w_classic_499",
+        category: "Wedding & Event Cards",
+        title: "Classic Royal Web Shaadi Card",
+        price: "₹499",
+        badge: "Best Value",
+        desc: "Mobile-first digital wedding invitation with live countdown, Google Maps venue button, WhatsApp RSVP & Royal Shehnai music.",
         image: "./shaadi-card.jpg",
-        link: "./shaadi-card.html",
-        tag: "Trending"
+        link: "./shaadi-card.html"
       },
       {
-        id: "p6",
-        category: "Web Invites & Cards",
+        id: "e_birthday",
+        category: "Wedding & Event Cards",
         title: "Birthday & Anniversary Web Card",
+        price: "₹499",
+        badge: "Celebration",
         desc: "Vibrant celebration invite with live countdown, party schedule, Google Maps venue button, confetti & WhatsApp RSVP.",
         image: "./birthday-card.jpg",
-        link: "./birthday-card.html",
-        tag: "Popular"
+        link: "./birthday-card.html"
       },
       {
-        id: "p7",
-        category: "Web Invites & Cards",
+        id: "e_griha",
+        category: "Wedding & Event Cards",
         title: "Griha Pravesh & Mundan Web Card",
+        price: "₹499",
+        badge: "Traditional",
         desc: "Traditional Indian Shubh Nimantran with Muhurat timing, Pooja schedule, Google Maps & WhatsApp RSVP.",
         image: "./griha-pravesh-card.jpg",
-        link: "./griha-pravesh-card.html",
-        tag: "Traditional"
+        link: "./griha-pravesh-card.html"
       },
       {
-        id: "p8",
-        category: "Web Invites & Cards",
+        id: "e_jagran",
+        category: "Wedding & Event Cards",
         title: "Jagran, Katha & Bhandara Invite",
+        price: "₹499",
+        badge: "Devotional",
         desc: "Devotional event invitation with Jyoti & Bhandara schedule, bhajan chimes, Google Maps & RSVP.",
         image: "./jagran-katha-card.jpg",
-        link: "./jagran-katha-card.html",
-        tag: "Devotional"
+        link: "./jagran-katha-card.html"
       },
       {
-        id: "p9",
-        category: "Client Projects",
+        id: "b_shop",
+        category: "Business Cards",
         title: "Shop Opening & Grand Muhurat Card",
+        price: "₹499",
+        badge: "Business",
         desc: "Showroom & shop inauguration card featuring Opening Day discount banner, countdown, Google Maps & RSVP.",
         image: "./shop-opening-card.jpg",
-        link: "./shop-opening-card.html",
-        tag: "Business"
+        link: "./shop-opening-card.html"
       },
       {
-        id: "p10",
-        category: "Client Projects",
+        id: "b_visiting",
+        category: "Business Cards",
         title: "Digital Business Visiting Card",
+        price: "₹499",
+        badge: "12-Month",
         desc: "1-tap Call, WhatsApp, Google Maps, Save Contact (.vcf) & Services showcase for local businesses.",
         image: "./business-card.jpg",
-        link: "./business-card.html",
-        tag: "12-Month"
+        link: "./business-card.html"
       },
       {
-        id: "p2",
+        id: "v_ai_ads",
         category: "Video & AI Edits",
         title: "AI Product & Brand Commercial Ads",
+        price: "Custom",
+        badge: "Portfolio",
         desc: "High-impact AI product ads, cinematic VFX & 9:16 social Reels edited for brands and creators.",
         image: "./ai-product-ads.jpg",
-        link: "https://lovely-singh-creations-ai-video-edi.vercel.app",
-        tag: "Portfolio"
+        link: "https://lovely-singh-creations-ai-video-edi.vercel.app"
       },
       {
-        id: "p3",
+        id: "v_reels",
         category: "Video & AI Edits",
         title: "VFX & Talking-Head Reels Suite",
+        price: "Custom",
+        badge: "Reels",
         desc: "Dynamic B-roll overlays, color grading, captions, and retention-focused edits for Instagram & YouTube Shorts.",
         image: "./reels-vfx-suite.jpg",
-        link: "https://instagram.com/lovelysingh81080",
-        tag: "Reels"
+        link: "https://instagram.com/lovelysingh81080"
       },
       {
-        id: "p4",
+        id: "d_thumbs",
         category: "Thumbnails & Design",
         title: "YouTube Thumbnails & Studio Makeovers",
-        desc: "Eye-catching YouTube thumbnails and AI studio-look product photo enhancements for creators and local businesses.",
+        price: "Custom",
+        badge: "Design",
+        desc: "Eye-catching YouTube thumbnails and AI studio-look product photo enhancements for creators and businesses.",
         image: "./youtube-thumbnails.jpg",
-        link: "https://wa.me/919588146645?text=Namaste%20Lovely%20Singh!%20Mujhe%20Thumbnail%20design%20karwana%20hai.",
-        tag: "Design"
-      },
-      {
-        id: "p5",
-        category: "Client Projects",
-        title: "Neon Astro Striker — HTML5 Game",
-        desc: "Play Neon Astro Striker online free on Playgama! Mobile-friendly HTML5 space shooter with custom synth audio.",
-        image: "./neon-astro-striker.jpg",
-        link: "https://playgama.com/game/o2npr7ihfg7ias",
-        tag: "Interactive"
+        link: "https://wa.me/919588146645?text=Namaste%20Lovely%20Singh!%20Mujhe%20Thumbnail%20design%20karwana%20hai."
       }
     ];
 
-    // Clear stale legacy localStorage cache from older Admin version so all 20 projects always show
     try { localStorage.removeItem("lovely_singh_hub_projects_v8"); } catch (e) {}
 
-    const CATEGORIES = ["All Work", "Web Invites & Cards", "Client Projects", "Video & AI Edits", "Thumbnails & Design"];
+    const CATEGORIES = ["All Work", "Wedding & Event Cards", "Business Cards", "Video & AI Edits", "Thumbnails & Design"];
     let activeCategory = "All Work";
     let searchQuery = "";
     let toastTimer = null;
+
+    function refreshIcons() {
+      if (window.lucide && typeof window.lucide.createIcons === "function") {
+        window.lucide.createIcons();
+      }
+    }
+
+    function waOrderLink(title, price) {
+      const msg = `Namaste Lovely Singh! Mujhe "Aisa hi chahiye": ${title} (${price}). Please order details bhejein.`;
+      return `https://wa.me/919588146645?text=${encodeURIComponent(msg)}`;
+    }
 
     function toggleDemoSound() {
       const vid = document.getElementById("studioDemoVideo");
@@ -713,14 +1020,34 @@
       if (vid.muted) {
         vid.muted = false;
         vid.play().catch(() => {});
-        btn.innerHTML = '<i data-lucide="volume-x" class="w-4 h-4"></i><span>Mute Karein</span>';
+        btn.innerHTML = '<i data-lucide="volume-x" class="w-3.5 h-3.5"></i><span>Mute</span>';
       } else {
         vid.muted = true;
-        btn.innerHTML = '<i data-lucide="volume-2" class="w-4 h-4"></i><span>Awaaz On Karein (Unmute)</span>';
+        btn.innerHTML = '<i data-lucide="volume-2" class="w-3.5 h-3.5"></i><span>Awaaz On</span>';
       }
-      if (window.lucide) lucide.createIcons();
+      refreshIcons();
     }
     window.toggleDemoSound = toggleDemoSound;
+
+    // Auto-enable optional local MP4 demo videos only if present on the server
+    function probeOptionalVideos() {
+      document.querySelectorAll(".demo-optional-video").forEach((vid) => {
+        const src = vid.getAttribute("data-src");
+        if (!src) return;
+        fetch(src, { method: "HEAD" })
+          .then((res) => {
+            if (!res.ok) return;
+            vid.src = src;
+            vid.classList.remove("hidden");
+            const wrap = vid.parentElement;
+            const poster = wrap.querySelector(".demo-poster");
+            const overlay = wrap.querySelector(".demo-overlay");
+            if (poster) poster.classList.add("hidden");
+            if (overlay) overlay.classList.add("hidden");
+          })
+          .catch(() => {});
+      });
+    }
 
     window.selectCategory = function (cat) {
       activeCategory = cat;
@@ -759,8 +1086,8 @@
         const isActive = activeCategory === cat;
         const cnt = countForCategory(cat);
         btn.className = isActive
-          ? "px-4 py-2 rounded-xl text-xs font-bold bg-gradient-to-r from-[#F2DC9B] to-[#D6B46F] text-[#140B22] whitespace-nowrap shadow-md transition cursor-pointer"
-          : "px-4 py-2 rounded-xl text-xs font-semibold bg-[#1C112B] text-[#E5DBF3] border border-[#9A6CD6]/30 hover:border-[#D6B46F]/60 whitespace-nowrap transition cursor-pointer";
+          ? "min-h-[40px] px-4 py-2 rounded-xl text-xs font-bold bg-gradient-to-r from-[#F5E1A4] to-[#D6B46F] text-[#140B22] whitespace-nowrap shadow-md transition cursor-pointer"
+          : "min-h-[40px] px-4 py-2 rounded-xl text-xs font-semibold bg-[#1C112B] text-[#E5DBF3] border border-[#9A6CD6]/30 hover:border-[#D6B46F]/60 whitespace-nowrap transition cursor-pointer";
         btn.textContent = `${cat} (${cnt})`;
         btn.addEventListener("click", () => {
           activeCategory = cat;
@@ -775,7 +1102,6 @@
       const grid = document.getElementById("projectsGrid");
       const empty = document.getElementById("emptyState");
       const summary = document.getElementById("resultsSummary");
-      document.getElementById("totalCountBadge").textContent = `${PROJECTS.length} Live Projects`;
 
       const q = searchQuery.trim().toLowerCase();
       const filtered = PROJECTS.filter(p => {
@@ -784,53 +1110,57 @@
           p.title.toLowerCase().includes(q) ||
           p.desc.toLowerCase().includes(q) ||
           p.category.toLowerCase().includes(q) ||
-          (p.tag || "").toLowerCase().includes(q);
+          p.price.toLowerCase().includes(q) ||
+          (p.badge || "").toLowerCase().includes(q);
         return matchCat && matchSearch;
       });
 
       summary.textContent = q
-        ? `Showing ${filtered.length} result${filtered.length === 1 ? "" : "s"} for "${searchQuery.trim()}"`
-        : `Showing ${filtered.length} live project${filtered.length === 1 ? "" : "s"} in ${activeCategory}`;
+        ? `Showing ${filtered.length} design${filtered.length === 1 ? "" : "s"} for "${searchQuery.trim()}"`
+        : `Showing ${filtered.length} live design${filtered.length === 1 ? "" : "s"} (${activeCategory})`;
 
       grid.innerHTML = "";
       if (filtered.length === 0) {
         empty.classList.remove("hidden");
-        if (window.lucide) lucide.createIcons();
+        refreshIcons();
         return;
       }
       empty.classList.add("hidden");
 
       filtered.forEach(p => {
         const card = document.createElement("article");
-        card.className = "glass-card rounded-2xl overflow-hidden flex flex-col hover:-translate-y-1 transition-all duration-300 group cursor-pointer";
+        card.className = "glass-card rounded-2xl overflow-hidden flex flex-col hover:-translate-y-1 transition-all duration-300 group";
         card.innerHTML = `
-          <div class="relative aspect-[16/9] bg-[#170E23] overflow-hidden">
+          <div class="relative aspect-[16/9] bg-[#170E23] overflow-hidden cursor-pointer" data-preview="${p.id}">
             <img src="${p.image}" alt="${p.title}" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
-            <div class="absolute inset-0 bg-gradient-to-t from-[#100C1D]/70 via-transparent to-transparent"></div>
-            <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-[#100C1D]/82 backdrop-blur text-[10px] font-bold text-[#F2DC9B] border border-[#D6B46F]/45">${p.category}</span>
-            <span class="absolute top-2.5 right-2.5 px-2.5 py-0.5 rounded-full bg-[#D6B46F] text-[#140B22] text-[10px] font-bold shadow">${p.tag}</span>
+            <div class="absolute inset-0 bg-gradient-to-t from-[#0E0A1A]/75 via-transparent to-transparent"></div>
+            <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-[#0E0A1A]/85 backdrop-blur text-[10px] font-bold text-[#F5E1A4] border border-[#D6B46F]/45">${p.badge}</span>
+            <span class="absolute top-2.5 right-2.5 px-2.5 py-1 rounded-full bg-gradient-to-r from-[#FFF3CE] to-[#D6B46F] text-[#140B22] text-[11px] font-extrabold shadow">${p.price}</span>
           </div>
           <div class="p-4 flex-1 flex flex-col">
-            <h3 class="font-display text-lg font-bold text-[#FAF5E8] leading-snug group-hover:text-[#F2DC9B] transition">${p.title}</h3>
+            <h3 class="font-display text-lg font-bold text-[#FAF5E8] leading-snug cursor-pointer group-hover:text-[#F5E1A4] transition" data-preview="${p.id}">${p.title}</h3>
             <p class="text-xs text-[#D5C8E8] mt-1.5 line-clamp-2 flex-1 leading-relaxed">${p.desc}</p>
-            <div class="mt-3.5 pt-3 border-t border-[#D6B46F]/18 flex items-center justify-between gap-2 text-xs">
-              <span class="text-[#F2DC9B] font-semibold inline-flex items-center gap-1">
-                <span>Preview</span>
-                <i data-lucide="eye" class="w-3.5 h-3.5"></i>
-              </span>
-              <a href="${p.link}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation();"
-                class="px-3 py-1 rounded-lg bg-[#2B1742] hover:bg-[#D6B46F] text-[#F2DC9B] hover:text-[#140B22] border border-[#D6B46F]/40 font-bold text-[11px] inline-flex items-center gap-1 transition">
-                <span>Open Live</span>
-                <i data-lucide="arrow-up-right" class="w-3 h-3"></i>
+            <div class="mt-4 pt-3 border-t border-[#D6B46F]/18 grid grid-cols-2 gap-2">
+              <a href="${p.link}" target="_blank" rel="noopener noreferrer"
+                 class="btn-secondary min-h-[42px] px-3 rounded-xl text-[11px] font-bold inline-flex items-center justify-center gap-1">
+                <i data-lucide="eye" class="w-3.5 h-3.5 text-[#F5E1A4]"></i>
+                <span>Live Demo</span>
+              </a>
+              <a href="${waOrderLink(p.title, p.price)}" target="_blank" rel="noopener noreferrer"
+                 class="btn-wa min-h-[42px] px-3 rounded-xl text-[11px] inline-flex items-center justify-center gap-1">
+                <i data-lucide="message-circle" class="w-3.5 h-3.5"></i>
+                <span>Aisa hi chahiye</span>
               </a>
             </div>
           </div>
         `;
-        card.addEventListener("click", () => openPreview(p.id));
+        card.querySelectorAll("[data-preview]").forEach(el => {
+          el.addEventListener("click", () => openPreview(p.id));
+        });
         grid.appendChild(card);
       });
 
-      if (window.lucide) lucide.createIcons();
+      refreshIcons();
     }
 
     function openPreview(id) {
@@ -838,15 +1168,14 @@
       if (!p) return;
       document.getElementById("previewImg").src = p.image;
       document.getElementById("previewCategory").textContent = p.category;
-      document.getElementById("previewTag").textContent = p.tag || "Live";
+      document.getElementById("previewPrice").textContent = p.price;
       document.getElementById("previewTitle").textContent = p.title;
       document.getElementById("previewDesc").textContent = p.desc;
       document.getElementById("previewLinkBtn").href = p.link;
-      document.getElementById("previewOrderBtn").href =
-        `https://wa.me/919588146645?text=${encodeURIComponent("Namaste Lovely Singh! Mujhe is design jaisa project order karna hai: " + p.title)}`;
+      document.getElementById("previewOrderBtn").href = waOrderLink(p.title, p.price);
       document.getElementById("previewModal").classList.remove("hidden");
       document.body.style.overflow = "hidden";
-      if (window.lucide) lucide.createIcons();
+      refreshIcons();
     }
 
     function closePreview() {
@@ -854,7 +1183,21 @@
       document.body.style.overflow = "";
     }
 
-    // Event Listeners
+    function openImageModal(imgSrc, title) {
+      document.getElementById("previewImg").src = imgSrc;
+      document.getElementById("previewCategory").textContent = "Verified Google Review";
+      document.getElementById("previewPrice").textContent = "5.0 ★";
+      document.getElementById("previewTitle").textContent = title;
+      document.getElementById("previewDesc").textContent = "Real customer review screenshot from Google Business Profile — Lovely Singh Creations.";
+      document.getElementById("previewLinkBtn").href = "https://www.google.com/maps/place//data=!4m2!3m1!1s0x6e0d066b34b60257:0xbfca26c3953fbfb1";
+      document.getElementById("previewOrderBtn").href = "https://wa.me/919588146645?text=Namaste%20Lovely%20Singh!%20Maine%20aapke%20Google%20reviews%20dekhe%2C%20mujhe%20Shaadi%20card%20order%20karna%20hai.";
+      document.getElementById("previewModal").classList.remove("hidden");
+      document.body.style.overflow = "hidden";
+      refreshIcons();
+    }
+    window.openImageModal = openImageModal;
+
+    // Event listeners
     const searchInput = document.getElementById("searchInput");
     const clearSearchBtn = document.getElementById("clearSearchBtn");
     searchInput.addEventListener("input", (e) => {
@@ -883,12 +1226,12 @@
       const details = document.getElementById("clientDetails").value.trim();
       if (!details) {
         document.getElementById("clientDetails").focus();
-        showToast("Please enter short project details first.");
+        showToast("Please apni wedding date ya details likhein.");
         return;
       }
-      const msg = `Namaste Lovely Singh!\n\nName: ${name}\nService: ${service}\nDetails: ${details}`;
+      const msg = `Namaste Lovely Singh!\n\nName: ${name}\nPackage: ${service}\nDetails: ${details}`;
       window.open(`https://wa.me/919588146645?text=${encodeURIComponent(msg)}`, "_blank", "noopener,noreferrer");
-      showToast("Opening WhatsApp...");
+      showToast("WhatsApp khul raha hai...");
     });
 
     document.getElementById("orderForm").addEventListener("submit", (e) => {
@@ -897,23 +1240,27 @@
       const service = document.getElementById("serviceType").value;
       const details = document.getElementById("clientDetails").value.trim();
       const subject = `New Order: ${service} — ${name}`;
-      const body = `Hi Lovely Singh,\n\nName: ${name}\nService: ${service}\nDetails: ${details}\n`;
+      const body = `Hi Lovely Singh,\n\nName: ${name}\nPackage: ${service}\nDetails: ${details}\n`;
       window.location.href = `mailto:lovely81080singh@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-      showToast("Opening Email to send order...");
+      showToast("Email khul raha hai...");
     });
 
-    // Sync sticky jump bar top offset with actual header height
     function syncHeaderOffset() {
       const hdr = document.getElementById("siteHeader");
       const bar = document.getElementById("quickHighlightsBar");
       if (hdr && bar) bar.style.top = hdr.offsetHeight + "px";
     }
     window.addEventListener("resize", syncHeaderOffset);
+    window.addEventListener("load", () => {
+      refreshIcons();
+      syncHeaderOffset();
+    });
 
     // Init
     renderCategories();
     renderProjects();
     syncHeaderOffset();
+    probeOptionalVideos();
   </script>
 </body>
 </html>
